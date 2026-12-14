@@ -94,7 +94,9 @@ app.whenReady().then(() => {
   const VENDOR_REWRITES = [
     ['https://cdn.tailwindcss.com/3.4.17', 'tailwind-3.4.17.js'],
     ['https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js', 'chart-4.4.1.min.js'],
-    ['https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js', 'lucide-0.460.0.min.js']
+    ['https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js', 'lucide-0.460.0.min.js'],
+    ['https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js', 'katex-0.16.11.min.js'],
+    ['https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js', 'katex-auto-render-0.16.11.min.js']
   ];
 
   protocol.handle('app', (request) => {

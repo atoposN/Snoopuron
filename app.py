@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Somnus Local Desktop Server (Zero External Dependencies — Python 3.10–3.13+)
-- Launches Somnus as a local desktop app at http://127.0.0.1:8765
+Snoopuron Local Desktop Server (Zero External Dependencies — Python 3.10–3.13+)
+- Launches Snoopuron as a local desktop app at http://127.0.0.1:8765
 - Automatically syncs browser state (papers, collections, structured notes, V1-Cortex gates) to disk under ./data/
 - Bridges live local Zotero 7 Desktop API (http://127.0.0.1:23119/api/users/0/...) when Zotero is running locally!
 """
@@ -27,7 +27,7 @@ DISK_SYNC_BRIDGE_JS = """
 // Injected exclusively by local app.py desktop server for automatic disk persistence under ./data/
 (function() {
   function isSomnusKey(k) {
-    return typeof k === 'string' && /^(somnus_|mouse_nrem_|somapup_|sleepsnoopy_)/.test(k);
+    return typeof k === 'string' && /^(snoopuron_|somnus_|mouse_nrem_|somapup_|sleepsnoopy_)/.test(k);
   }
   async function pullDiskState() {
     try {

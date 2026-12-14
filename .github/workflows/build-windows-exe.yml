@@ -1,4 +1,4 @@
-name: Build Somnus Windows Installer (.exe)
+name: Build Snoopuron Windows Installer (.exe)
 
 on:
   workflow_dispatch:
@@ -32,7 +32,7 @@ jobs:
       - name: Upload Windows .exe Installers as Downloadable Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Somnus-Windows-Installers-x64
+          name: Snoopuron-Windows-Installers-x64
           path: |
             dist/*.exe
           if-no-files-found: error

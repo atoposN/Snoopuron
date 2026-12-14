@@ -1,13 +1,14 @@
-__pycache__/
-*Private*
-*.enc
-*.vault.json
-data/somnus_workspace_state.json
-data/private_*
-data/somnus_auth_db.json
-*.py[cod]
 node_modules/
 dist/
-data/somnus_workspace_state.json
+build/vendor/
+__pycache__/
+*.pyc
 .DS_Store
 Thumbs.db
+
+# Never commit personal encrypted vaults or local workspace state to public GitHub
+My-Private-*.json
+*Private*Vault*.json
+*.snoopuron.enc
+*.somnus.enc
+data/*_workspace_state.json

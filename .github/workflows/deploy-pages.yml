@@ -1,4 +1,4 @@
-name: Deploy Somnus to GitHub Pages
+name: Deploy Snoopuron to GitHub Pages
 
 on:
   push:

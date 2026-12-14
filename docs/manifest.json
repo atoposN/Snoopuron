@@ -1,11 +1,11 @@
 {
-  "name": "Somnus \u2014 Global Neuroscience & PhD Search Engine, Knowledge Commons & Story Studio",
-  "short_name": "Somnus",
-  "description": "5-channel neuroscience literature search engine, 17 free full-text textbooks, 61 flashcards, 4 interactive computational neuroscience simulators, and Research Story Cards.",
+  "name": "Snoopuron — Neuroscience Literature Search, Learning Tree, Math Lab & Zotero Workbench",
+  "short_name": "Snoopuron",
+  "description": "5-channel neuroscience paper search engine, 30-node Learning Tree, 84 textbook knowledge cards, 9 interactive Math Lab simulators, local-PDF Zotero manager, selection translation, and AES-256 encrypted notes.",
   "start_url": "./index.html",
   "display": "standalone",
-  "background_color": "#FAF9F6",
-  "theme_color": "#FAF9F6",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2C2C2A",
   "icons": [
     {
       "src": "./icon.png",

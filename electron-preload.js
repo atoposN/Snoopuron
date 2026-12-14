@@ -8,7 +8,7 @@ contextBridge.exposeInMainWorld('somnusDesktop', {
 });
 
 function isSomnusStorageKey(k) {
-  return typeof k === 'string' && /^(somnus_|mouse_nrem_|somapup_|sleepsnoopy_)/.test(k);
+  return typeof k === 'string' && /^(snoopuron_|somnus_|mouse_nrem_|somapup_|sleepsnoopy_)/.test(k);
 }
 
 // Automatically hydrate & mirror all Somnus localStorage keys (including multi-user AES-256-GCM vaults) to %APPDATA%/Somnus/

@@ -1,8 +1,8 @@
 @echo off
 chcp 65001 >nul
-title Somnus Windows Installer Builder (.exe)
+title Snoopuron Windows Installer Builder (.exe)
 echo ============================================================================
-echo   Somnus v2.1 — Windows Standalone Installer ^& Portable .exe Builder
+echo   Snoopuron v5.7 — Windows Standalone Installer ^& Portable .exe Builder
 echo ============================================================================
 echo.
 

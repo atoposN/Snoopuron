@@ -1,8 +1,8 @@
 {
-  "name": "somnus",
-  "version": "5.0.0",
-  "description": "Somnus \u2014 Global Neuroscience & PhD Search Engine, Knowledge Commons & Research Story Studio",
-  "author": "Somnus Contributors",
+  "name": "snoopuron",
+  "version": "5.7.0",
+  "description": "Snoopuron — Neuroscience Search Engine, Learning Tree, Math Lab, Zotero PDF Manager & Encrypted Notes",
+  "author": "Snoopuron Contributors",
   "license": "MIT",
   "main": "electron-main.js",
   "scripts": {
@@ -24,9 +24,9 @@
     "electron-builder": "^25.1.8"
   },
   "build": {
-    "appId": "org.somnus.desktop",
-    "productName": "Somnus",
-    "copyright": "Copyright (c) 2026 Somnus Contributors",
+    "appId": "org.snoopuron.desktop",
+    "productName": "Snoopuron",
+    "copyright": "Copyright (c) 2026 Snoopuron Contributors",
     "asar": true,
     "files": [
       "docs/**/*",

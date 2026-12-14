@@ -1,4 +1,4 @@
-const CACHE_NAME = 'somnus-official-v5.1';
+const CACHE_NAME = 'snoopuron-official-v5.7';
 const ASSETS = ['./index.html', './manifest.json', './icon.png'];
 
 self.addEventListener('install', event => {
@@ -18,10 +18,11 @@ self.addEventListener('activate', event => {
 
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
+  if (!event.request.url.startsWith(self.location.origin)) return;
   event.respondWith(
     fetch(event.request)
       .then(resp => {
-        if (resp && resp.status === 200 && event.request.url.startsWith(self.location.origin)) {
+        if (resp && resp.status === 200) {
           const clone = resp.clone();
           caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone)).catch(() => {});
         }

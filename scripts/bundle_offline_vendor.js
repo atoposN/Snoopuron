@@ -23,6 +23,14 @@ const ASSETS = [
     ]
   },
   {
+    name: 'katex-0.16.11.min.js',
+    urls: ['https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js']
+  },
+  {
+    name: 'katex-auto-render-0.16.11.min.js',
+    urls: ['https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js']
+  },
+  {
     name: 'lucide-0.460.0.min.js',
     urls: [
       'https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js',
