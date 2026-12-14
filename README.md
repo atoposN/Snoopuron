@@ -1,6 +1,6 @@
 # Snoopuron
 
-**Snoopuron** (*Snoopy × Neuron*) is a workspace for neuroscience literature search, structured self-study, biophysical simulation, and local reference management.
+**Snoopuron** is a workspace for neuroscience literature search, structured self-study, biophysical simulation, and local reference management.
 
 Everything runs locally in a single self-contained web app (`docs/index.html`)—deployable in seconds on **GitHub Pages**, runnable locally via Python, or packagable as an offline **Windows Desktop App (`.exe`)**.
 
