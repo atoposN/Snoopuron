@@ -1,4 +1,4 @@
-const CACHE_NAME = 'snoopuron-official-v5.8';
+const CACHE_NAME = 'snoopuron-official-v7.0';
 const ASSETS = ['./index.html', './manifest.json', './icon.png'];
 
 self.addEventListener('install', event => {
