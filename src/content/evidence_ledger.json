@@ -1,0 +1,492 @@
+[
+  {
+    "evId": "EV-001",
+    "study": {
+      "authors": "Wildenberg G, Li H, Kasthuri N et al.",
+      "year": 2023,
+      "title": "Isochronic development of cortical synapses in primates and mice",
+      "journal": "Nature Communications 14:8018",
+      "doi": "10.1038/s41467-023-43088-3",
+      "url": "https://doi.org/10.1038/s41467-023-43088-3",
+      "status": "Published Peer-Reviewed Article"
+    },
+    "experiment": {
+      "species": "Mouse",
+      "strain": "C57BL/6",
+      "ageGroups": "P6, P14, P36, P105 (Adult >= P60)",
+      "brainRegion": "Primary Visual Cortex (V1)",
+      "cellType": "Layer 2/3 Pyramidal Dendrites (3D Serial Electron Microscopy)"
+    },
+    "observation": {
+      "metric": "Dendritic spine synapse linear density",
+      "values": "P6: 0.01 ± 0.007 /µm → P14: 0.87 ± 0.08 /µm → P36: 1.63 ± 0.11 /µm → P105: 2.10 ± 0.21 /µm",
+      "unit": "synapses / µm dendritic length",
+      "errorType": "Mean ± SEM"
+    },
+    "sample": {
+      "animalN": "N = 1 mouse per age timepoint (4 mice total across P6, P14, P36, P105)",
+      "subUnitN": "n = 15–20 reconstructed dendrite segments per age dataset"
+    },
+    "provenance": {
+      "location": "Fig. 1b & Supplementary Table 1",
+      "extraction": "Verified directly against published Nature Communications main figure & supplement"
+    },
+    "interpretation": {
+      "authorConclusion": "Mouse V1 L2/3 excitatory spine density rises monotonically from P6 through P105 without a net macroscopic pruning drop in this dataset, whereas shaft synapse density rises slowly.",
+      "limitations": "High nanometer ultrastructural measurement fidelity, but N = 1 animal per age cannot quantify inter-animal biological variance."
+    },
+    "modelMapping": {
+      "targetParam": "W_EE (via structural contact proxy K_EE)",
+      "equationRole": "W_EE^eff ∝ K_EE · q_EE · p_r",
+      "mappingType": "Indirect Structural Proxy + Cross-Region Extrapolation",
+      "assumptions": "Constrains V1 L2/3 anatomical spine count only; does NOT measure unitary AMPA conductance q_EE, release probability p_r, silent-synapse fraction, or frontal/mPFC Layer 5 adolescent pruning."
+    },
+    "verification": {
+      "expQuality": "High Ultrastructural Precision (3D EM) · Limited Animal Sample (N = 1/age)",
+      "mappingConf": "Low–Moderate for Frontal/mPFC L5 W_EE (High for V1 L2/3 structural K_EE)",
+      "reviewStatus": "Primary-Paper Verified (v7.1)"
+    }
+  },
+  {
+    "evId": "EV-002",
+    "study": {
+      "authors": "Zuo Y, Lin A, Chang P, Gan WB",
+      "year": 2005,
+      "title": "Development of long-term dendritic spine stability in diverse regions of cerebral cortex",
+      "journal": "Neuron 46(2):181–189",
+      "doi": "10.1016/j.neuron.2005.04.001",
+      "pmid": "15848798",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15848798/",
+      "status": "Published Peer-Reviewed Article"
+    },
+    "experiment": {
+      "species": "Mouse",
+      "strain": "Thy1-YFP-H",
+      "ageGroups": "Young Adolescent (1 month, ~P30) vs. Adult (>4 months, >= P120)",
+      "brainRegion": "Barrel, Motor & Frontal Cortex",
+      "cellType": "Layer 5 Pyramidal Neuron Apical Tuft Dendrites in Layer 1"
+    },
+    "observation": {
+      "metric": "Longitudinal in vivo 2-photon dendritic spine elimination vs. formation",
+      "values": "Adolescent (~P30) elimination exceeds formation across barrel/motor/frontal L5 tufts; in adults (>4 mo) only ~26% eliminated and ~19% formed over 18 months",
+      "unit": "% of initial spines over longitudinal interval",
+      "errorType": "Longitudinal within-animal % turnover"
+    },
+    "sample": {
+      "animalN": "Multi-animal longitudinal cohorts across cortical areas",
+      "subUnitN": "Hundreds of tracked L5 apical dendritic spines per region"
+    },
+    "provenance": {
+      "location": "Figs. 1–4",
+      "extraction": "Primary paper abstract & longitudinal turnover figures"
+    },
+    "interpretation": {
+      "authorConclusion": "Diverse neocortical regions undergo net spine loss during young adolescence (~1–2 months) before transitioning into lifelong adult structural stability.",
+      "limitations": "Transcranial 2P resolves L1 apical tufts of Thy1-YFP-H L5b neurons; basal dendrites in L5 and inhibitory shaft synapses are not imaged."
+    },
+    "modelMapping": {
+      "targetParam": "W_EE (Adolescent P30 → Adult >= P60 L5 remodeling)",
+      "equationRole": "dK_EE / dt < 0 during P30–P60 adolescent window",
+      "mappingType": "Indirect Apical Structural Turnover Proxy",
+      "assumptions": "Assumes L1 apical tuft spine elimination parallels net recurrent L5 excitatory down-selection; requires pairing with electrophysiological uEPSP data."
+    },
+    "verification": {
+      "expQuality": "High (Chronic Within-Animal In Vivo 2P)",
+      "mappingConf": "Moderate (L1 Apical Tuft → L5 Recurrent Coupling Extrapolation)",
+      "reviewStatus": "Primary-Paper Verified (v7.1)"
+    }
+  },
+  {
+    "evId": "EV-003",
+    "study": {
+      "authors": "Oswald AMM, Reyes AD",
+      "year": 2008,
+      "title": "Maturation of intrinsic and synaptic properties of layer 2/3 pyramidal neurons in mouse auditory cortex",
+      "journal": "Journal of Neurophysiology 99(6):2998–3008",
+      "doi": "10.1152/jn.01160.2007",
+      "pmcid": "PMC3056441",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056441/",
+      "status": "Published Peer-Reviewed Article"
+    },
+    "experiment": {
+      "species": "Mouse",
+      "strain": "Swiss Webster / Wild-type",
+      "ageGroups": "P10–P14, P15–P18, P19–P29",
+      "brainRegion": "Primary Auditory Cortex (A1)",
+      "cellType": "Layer 2/3 Pyramidal Neurons (Whole-Cell Current-Clamp in Acute Slice)"
+    },
+    "observation": {
+      "metric": "Passive single-cell membrane time constant (τ_m)",
+      "values": "P10–P14: 38 ± 9 ms (n = 56) → P15–P18: 26 ± 7 ms (n = 66) → P19–P29: 15 ± 5 ms (n = 66)",
+      "unit": "ms",
+      "errorType": "Mean ± SD (explicitly reported as SD in Table 1, NOT SEM)"
+    },
+    "sample": {
+      "animalN": "Acute brain slice cohorts across P10–P29",
+      "subUnitN": "n = 56 cells (P10–P14), n = 66 cells (P15–P18), n = 66 cells (P19–P29)"
+    },
+    "provenance": {
+      "location": "Fig. 1A & Table 1",
+      "extraction": "Exact group values, cell counts, and SD error convention verified from Table 1"
+    },
+    "interpretation": {
+      "authorConclusion": "Postnatal maturation after hearing onset (~P12) halves passive membrane time constant τ_m and input resistance R_in while hyperpolarizing V_rest and raising rheobase.",
+      "limitations": "Measured in quiescent acute slice up to P29; adult >= P60 stabilization and in vivo high-conductance synaptic shunting are outside slice conditions."
+    },
+    "modelMapping": {
+      "targetParam": "τ_pop (via single-cell membrane τ_m biophysical lower/upper scaling)",
+      "equationRole": "τ_eff = C_m / (g_L + G_syn); τ_pop ≠ τ_m",
+      "mappingType": "Single-Cell Biophysical Constraint (Requires Mean-Field Reduction)",
+      "assumptions": "Passive slice τ_m = R_m C_m is NOT equal to macroscopic Wilson–Cowan population τ_pop; in vivo background conductance and spike-generation speed shorten effective population response time."
+    },
+    "verification": {
+      "expQuality": "High (Large-n Intracellular Patch-Clamp, n = 188 total cells)",
+      "mappingConf": "Moderate (τ_m → τ_pop requires Fokker–Planck / Zerlaut transfer reduction)",
+      "reviewStatus": "Primary-Paper Verified (v7.1)"
+    }
+  },
+  {
+    "evId": "EV-004",
+    "study": {
+      "authors": "Oswald AMM, Reyes AD",
+      "year": 2008,
+      "title": "Maturation of intrinsic and synaptic properties of layer 2/3 pyramidal neurons in mouse auditory cortex",
+      "journal": "Journal of Neurophysiology 99(6):2998–3008",
+      "doi": "10.1152/jn.01160.2007",
+      "pmcid": "PMC3056441",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3056441/",
+      "status": "Published Peer-Reviewed Article"
+    },
+    "experiment": {
+      "species": "Mouse",
+      "strain": "Swiss Webster / Wild-type",
+      "ageGroups": "P10–P29 (spanning pre- and post-hearing onset)",
+      "brainRegion": "Primary Auditory Cortex (A1)",
+      "cellType": "Paired Layer 2/3 → Layer 2/3 Pyramidal Neuron Whole-Cell Recordings"
+    },
+    "observation": {
+      "metric": "Local recurrent L2/3 excitatory connection probability vs. unitary EPSP & paired-pulse ratio (PPR)",
+      "values": "Local L2/3→L2/3 connection probability shows no significant change across P10–P29, whereas uEPSP decay shortens and 10 Hz PPR rises from strongly depressing (~0.68 at P10–11) toward ~0.94 by P19–P28",
+      "unit": "Connection probability p_conn & dimensionless PPR (EPSP2 / EPSP1)",
+      "errorType": "Paired-recording group means"
+    },
+    "sample": {
+      "animalN": "Multi-slice paired whole-cell developmental series",
+      "subUnitN": "Tested local pyramidal-to-pyramidal synaptic pairs across P10–P29"
+    },
+    "provenance": {
+      "location": "Figs. 3–6 & Synaptic Properties Tables (PMC3056441 / PMC3172364)",
+      "extraction": "Verified from Oswald & Reyes (2008, 2010) paired-patch results"
+    },
+    "interpretation": {
+      "authorConclusion": "Post-hearing local recurrent maturation is driven primarily by faster uEPSPs and reduced short-term synaptic depression rather than wholesale changes in local L2/3 pair connection probability.",
+      "limitations": "Local <100 µm slice pairs only (long-range horizontal/inter-areal axons severed in slice)."
+    },
+    "modelMapping": {
+      "targetParam": "Dissociating K_EE (connection count) vs. q_EE(r) (frequency-dependent efficacy)",
+      "equationRole": "G_steady(r) = K · r · q_0 · τ_s / (1 + U · r · τ_rec)",
+      "mappingType": "Direct Mechanistic Dissociation of Structural p_conn vs. Dynamic STP",
+      "assumptions": "Demonstrates why developmental changes in sustained UP-state recurrent drive can arise from declining short-term depression (lower U / faster recovery) even when local p_conn is constant."
+    },
+    "verification": {
+      "expQuality": "High (Direct Paired Whole-Cell Synaptic Physiology)",
+      "mappingConf": "High for Local L2/3 STP Mechanism · Moderate Cross-Area",
+      "reviewStatus": "Primary-Paper Verified (v7.1)"
+    }
+  },
+  {
+    "evId": "EV-005",
+    "study": {
+      "authors": "Salami M, Itami C, Tsumoto T, Kimura F",
+      "year": 2003,
+      "title": "Change of conduction velocity by regional myelination yields constant latency irrespective of distance between thalamus and cortex",
+      "journal": "Proceedings of the National Academy of Sciences (PNAS) 100(10):6174–6179",
+      "doi": "10.1073/pnas.0937380100",
+      "pmid": "12719546",
+      "pmcid": "PMC156345",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC156345/",
+      "status": "Published Peer-Reviewed Article"
+    },
+    "experiment": {
+      "species": "Mouse",
+      "strain": "C57BL/6",
+      "ageGroups": "Pre-myelinated neonatal/juvenile vs. myelinated post-weaning (P7 → P21–P35+)",
+      "brainRegion": "Ventroposteromedial Thalamus (VPM) → Somatosensory Barrel Cortex (S1) Pathway",
+      "cellType": "Thalamocortical Relay Axons (White Matter vs. Intracortical Segments)"
+    },
+    "observation": {
+      "metric": "Segmental axonal conduction velocity & total thalamocortical arrival latency",
+      "values": "Regional white-matter myelination boosts conduction velocity ~10-fold relative to intracortical unmyelinated branches, equalizing total TC arrival latency (~2–3 ms) across varying cortical distances",
+      "unit": "m/s (conduction velocity) & ms (arrival latency)",
+      "errorType": "Multi-site stimulation latency regression"
+    },
+    "sample": {
+      "animalN": "Thalamocortical slice preparations across postnatal myelination stages",
+      "subUnitN": "Multi-site white-matter & intracortical stimulation recordings"
+    },
+    "provenance": {
+      "location": "Figs. 2–4 (PMC156345)",
+      "extraction": "Verified from PNAS full text"
+    },
+    "interpretation": {
+      "authorConclusion": "Selective regional myelination between thalamus and subcortical white matter eliminates path-length latency disparities across the cortical sheet.",
+      "limitations": "Acute slice temperature and severed long-range loops; corticothalamic Layer 6 feedback axons remain slower than feedforward TC drivers."
+    },
+    "modelMapping": {
+      "targetParam": "delay (Thalamocortical Loop Delay Δ_TC)",
+      "equationRole": "r_E(t) receives TC input at (t - Δ_TC)",
+      "mappingType": "Direct Axonal + Synaptic Delay Constraint",
+      "assumptions": "Round-trip TC↔Cortex loop delay combines feedforward TC (~2–3 ms) + slower L6/L5 corticothalamic return + synaptic rise times."
+    },
+    "verification": {
+      "expQuality": "High (Direct Segmental Conduction Velocity Decomposition)",
+      "mappingConf": "High for Sensory VPM→S1 Feedforward Delay",
+      "reviewStatus": "Primary-Paper Verified (v7.1)"
+    }
+  },
+  {
+    "evId": "EV-006",
+    "study": {
+      "authors": "Murata Y, Colonnese MT",
+      "year": 2018,
+      "title": "Thalamus controls development and expression of arousal states in visual cortex",
+      "journal": "Journal of Neuroscience 38(41):8772–8786",
+      "doi": "10.1523/JNEUROSCI.1519-18.2018",
+      "pmid": "30150360",
+      "pmcid": "PMC6181317",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6181317/",
+      "status": "Published Peer-Reviewed Article"
+    },
+    "experiment": {
+      "species": "Rat (Sprague-Dawley — note species distinction from mouse!)",
+      "strain": "Sprague-Dawley (male & female pups; eyelid opening P13–P14)",
+      "ageGroups": "P7, P10, P13, P16+",
+      "brainRegion": "Dorsal Lateral Geniculate Nucleus (dLGN) & Primary Visual Cortex (VC Layer 4)",
+      "cellType": "Simultaneous In Vivo Thalamic & Cortical Laminar LFP + Multi-Unit Activity (MUA)"
+    },
+    "observation": {
+      "metric": "Transition to continuous spontaneous cortical firing & effect of 1 mM muscimol dLGN silencing",
+      "values": "Discontinuous silence-interrupted bursts at P7–P10 switch abruptly by P13 to continuous state-modulated activity; acute dLGN muscimol silencing at P13 drops VC spike continuity/rate and abolishes movement beta–gamma power (p = 0.031, Wilcoxon signed-rank)",
+      "unit": "% change in VC L4 MUA spike rate, continuity & LFP spectral power",
+      "errorType": "Within-animal pre vs. post muscimol paired comparison (Wilcoxon signed-rank)"
+    },
+    "sample": {
+      "animalN": "N = 6 rats per age group for thalamic silencing (Fig. 3C, D)",
+      "subUnitN": "Paired dLGN + VC laminar silicon probe penetrations per animal"
+    },
+    "provenance": {
+      "location": "Fig. 2B & Fig. 3A–D (PMC6181317)",
+      "extraction": "Exact species (rat), sample size (N = 6 each), drug (1 mM muscimol), and p = 0.031 verified from PMC6181317"
+    },
+    "interpretation": {
+      "authorConclusion": "Thalamic drive from dLGN is required for the P13 emergence of continuous visual cortical activity and movement-related beta–gamma desynchronization.",
+      "limitations": "Conducted in Sprague-Dawley rats (eyelid opening P13–P14); mouse visual/somatosensory milestones shift by ~1–2 postnatal days."
+    },
+    "modelMapping": {
+      "targetParam": "W_TE (Tonic Thalamocortical Drive Required for Continuous Cortical Regime)",
+      "equationRole": "I_TC = W_TE · r_TC shifting cortical nullcline across saddle-node / bistability threshold",
+      "mappingType": "Causal In Vivo Circuit Perturbation (Cross-Species Rat → Mouse Anchor)",
+      "assumptions": "Requires ~1–2 day developmental age alignment when mapping rat P13 onto C57BL/6 mouse P11–P13 trajectories."
+    },
+    "verification": {
+      "expQuality": "High (Causal In Vivo Paired Thalamic/Cortical Silencing, N = 6/age)",
+      "mappingConf": "Moderate–High (High for Visual TC Mechanism; Cross-Species Rat→Mouse Note)",
+      "reviewStatus": "Primary-Paper Verified (v7.1)"
+    }
+  },
+  {
+    "evId": "EV-007",
+    "study": {
+      "authors": "Maret S, Faraguna U, Nelson AB, Cirelli C, Tononi G",
+      "year": 2011,
+      "title": "Sleep and wake modulate spine turnover in the adolescent mouse cortex",
+      "journal": "Nature Neuroscience 14(11):1418–1420",
+      "doi": "10.1038/nn.2934",
+      "pmcid": "PMC3203346",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3203346/",
+      "status": "Published Peer-Reviewed Article"
+    },
+    "experiment": {
+      "species": "Mouse",
+      "strain": "Thy1-YFP-H",
+      "ageGroups": "Adolescent P23–P44 (pre-P60)",
+      "brainRegion": "Sensorimotor Cortex",
+      "cellType": "Layer 5 Pyramidal Apical Dendritic Spines (Repeated In Vivo 2P Across Sleep vs. Wake/SD)"
+    },
+    "observation": {
+      "metric": "Net dendritic spine gain vs. loss across spontaneous sleep (W1S2), spontaneous wake (S1W2), and 6–7 h sleep deprivation (W1SD2)",
+      "values": "Total turnover 3.5 ± 1.9% (W1S2) & 4.1 ± 2.4% (S1W2) & 2.6 ± 1.7% (W1SD2); net spine density decreases after sleep (loss > gain) but shows net increase after wake or sleep deprivation (mostly stubby/thin spines; mushroom spines unchanged)",
+      "unit": "% of imaged spines per session (237 ± 124 spines/mouse)",
+      "errorType": "Mean ± SD (non-parametric Mann–Whitney / Kruskal–Wallis tests)"
+    },
+    "sample": {
+      "animalN": "S1W2: N = 11 mice; W1SD2: N = 13 mice; W1S2 matched cohort",
+      "subUnitN": "237 ± 124 spines imaged per mouse (Mean ± SD)"
+    },
+    "provenance": {
+      "location": "Fig. 1b–e (PMC3203346)",
+      "extraction": "Exact group N, Mean ± SD spine counts, and video-scoring caveat verified from PMC3203346"
+    },
+    "interpretation": {
+      "authorConclusion": "In adolescent P23–P44 mouse cortex, wakefulness favors net spine gain whereas sleep is required for net spine elimination.",
+      "limitations": "Non-invasive motor-video sleep estimation (>=90% accuracy for total sleep) avoided electrode inflammation but could not separate NREM vs. REM contributions."
+    },
+    "modelMapping": {
+      "targetParam": "Slow State-Dependent Homeostatic Down-Selection of W_EE",
+      "equationRole": "Slow homeostatic plasticity dW_EE/dt across sleep–wake cycles",
+      "mappingType": "Phenomenological State-Dependent Structural Plasticity Anchor",
+      "assumptions": "Applies specifically to adolescent P23–P44 stubby/thin spine turnover; adult >= P60 synaptic homeostasis relies more on sub-spine AMPAR trafficking/size renormalization."
+    },
+    "verification": {
+      "expQuality": "High (Controlled Time-of-Day Sleep Deprivation + Longitudinal 2P, N = 11–13/group)",
+      "mappingConf": "Moderate (NREM vs. REM unseparated; Adolescent-specific)",
+      "reviewStatus": "Primary-Paper Verified (v7.1)"
+    }
+  },
+  {
+    "evId": "EV-008",
+    "study": {
+      "authors": "Krone LB, Yamagata T, Blanco-Duque C et al. (Vyazovskiy VV)",
+      "year": 2021,
+      "title": "A role for the cortex in sleep–wake regulation",
+      "journal": "Nature Neuroscience 24(9):1210–1215",
+      "doi": "10.1038/s41593-021-00894-6",
+      "pmid": "34341585",
+      "pmcid": "PMC7612118",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612118/",
+      "status": "Published Peer-Reviewed Article"
+    },
+    "experiment": {
+      "species": "Mouse",
+      "strain": "Rbp4-Cre;Ai14;Snap25fl/fl triple transgenic vs. Cre-negative littermates",
+      "ageGroups": "Adult (>= P60)",
+      "brainRegion": "Pan-Neocortical Layer 5 Subsets AND Hippocampal Dentate Gyrus",
+      "cellType": "Rbp4-Cre+ Cortical Layer 5 Pyramidal Neurons + Dentate Gyrus Granule Cells (Chronic t-SNARE SNAP25 Ablation)"
+    },
+    "observation": {
+      "metric": "24-h vigilance state architecture & post-sleep-deprivation EEG slow-wave activity (SWA) rebound",
+      "values": "Chronic SNAP25 ablation markedly increases total wakefulness and blunts homeostatic NREM SWA rebound after sleep deprivation while leaving circadian phase-shifting intact (Fig. 3e–f)",
+      "unit": "Hours awake & normalized EEG SWA (0.5–4 Hz) rebound",
+      "errorType": "Between-genotype cohort comparison (Mean ± SEM)"
+    },
+    "sample": {
+      "animalN": "Adult transgenic & control cohorts (e.g., t(18) = 2.94, N ≈ 20 mice in Methods body-weight check)",
+      "subUnitN": "Chronic 24-h frontal/occipital EEG + EMG recordings"
+    },
+    "provenance": {
+      "location": "Figs. 1–3 & Methods ('Animals', PMC7612118)",
+      "extraction": "Verified verbatim from PMC7612118 Methods: Rbp4-Cre;Ai14;Snap25fl/fl targets cortical L5 pyramidal AND dentate gyrus granule cells"
+    },
+    "interpretation": {
+      "authorConclusion": "SNARE-dependent synaptic output from Rbp4-Cre+ cortical/archicortical populations contributes to sleep–wake architecture and homeostatic sleep drive.",
+      "limitations": "CRITICAL TARGETING SCOPE: As stated in the paper's Methods, Rbp4-Cre ablates SNAP25 in BOTH subsets of neocortical Layer 5 pyramidal cells AND hippocampal dentate gyrus granule cells from development onward (with ~13% lower adult body weight, 21.3±0.6 g vs. 24.4±0.6 g)."
+    },
+    "modelMapping": {
+      "targetParam": "Cortical Excitatory Output Drive onto Subcortical Arousal/Thalamic Loops & Process S",
+      "equationRole": "Downstream L5/cortical output coupling & slow homeostatic SWA gain",
+      "mappingType": "Causal Genetic Silencing Constraint (With Dentate Gyrus Co-Targeting Caveat)",
+      "assumptions": "Cannot be modeled as a 100% pure acute neocortex-only L5 perturbation because Rbp4-Cre co-silences dentate gyrus granule cells and acts chronically across development."
+    },
+    "verification": {
+      "expQuality": "High (Chronic In Vivo Sleep Homeostasis & Circadian Dissociation)",
+      "mappingConf": "Moderate–High (Requires Accounting for Dentate Gyrus Co-Expression & Chronic Ablation)",
+      "reviewStatus": "Primary-Paper Verified (v7.1)"
+    }
+  },
+  {
+    "evId": "EV-009",
+    "study": {
+      "authors": "Astori S, Wimmer RD, Prosser HM et al. (Lüthi A)",
+      "year": 2011,
+      "title": "The CaV3.3 calcium channel is the major sleep spindle pacemaker in thalamus",
+      "journal": "Proceedings of the National Academy of Sciences (PNAS) 108(33):13823–13828",
+      "doi": "10.1073/pnas.1105115108",
+      "url": "https://www.pnas.org/doi/10.1073/pnas.1105115108",
+      "status": "Published Peer-Reviewed Article"
+    },
+    "experiment": {
+      "species": "Mouse",
+      "strain": "Cacna1i−/− (CaV3.3−/−) vs. Wild-Type Littermates",
+      "ageGroups": "Thalamic slice physiology + Adult spontaneous sleep EEG",
+      "brainRegion": "Thalamic Reticular Nucleus (nRt / TRN) & Thalamocortical Relay Nuclei",
+      "cellType": "nRt GABAergic Neurons (expressing CaV3.3/CaV3.2) vs. TC Relay Neurons (expressing CaV3.1)"
+    },
+    "observation": {
+      "metric": "nRt T-type Ca²⁺ current, oscillatory rebound bursting (4–10 Hz), and in vivo NREM EEG σ spindle power (10–12 Hz)",
+      "values": "CaV3.3 deletion reduces nRt T-current to <30% of WT, abolishes low-threshold oscillatory bursting while sparing tonic firing & TC CaV3.1 currents, and selectively weakens 10–12 Hz σ power at NREM→REM transitions",
+      "unit": "% WT T-current & EEG σ band (10–12 Hz) power density",
+      "errorType": "WT vs. CaV3.3−/− littermate comparison"
+    },
+    "sample": {
+      "animalN": "Homozygous CaV3.3−/− & WT littermate cohorts (e.g., qRT-PCR n = 6/group; slice & in vivo EEG cohorts)",
+      "subUnitN": "Whole-cell patch + dendritic Ca²⁺ imaging + chronic sleep EEG"
+    },
+    "provenance": {
+      "location": "Figs. 1–4 (PNAS 108:13823–13828)",
+      "extraction": "Single-study record separated from later double-KO & neuropeptide studies"
+    },
+    "interpretation": {
+      "authorConclusion": "CaV3.3 channels are essential for nRt dendritic Ca²⁺-driven rebound bursting and serve as a primary molecular pacemaker for sleep spindles.",
+      "limitations": "Constitutive germline knockout of Cacna1i across brain regions expressing CaV3.3."
+    },
+    "modelMapping": {
+      "targetParam": "W_TR & Intrinsic TRN Burst Gain (g_T,TRN)",
+      "equationRole": "TRN rebound burst gain driving TC–TRN 9–16 Hz spindle loop",
+      "mappingType": "Direct Ion-Channel-to-Rhythm Pacemaker Constraint",
+      "assumptions": "Supports explicitly parameterizing TRN rebound burst excitability separately from tonic GABAergic inhibition."
+    },
+    "verification": {
+      "expQuality": "High (Multi-Scale Channel KO → Slice Dendritic Ca²⁺ → In Vivo Sleep EEG)",
+      "mappingConf": "High for TRN Spindle Rhythmogenesis",
+      "reviewStatus": "Primary-Paper Verified (v7.1)"
+    }
+  },
+  {
+    "evId": "EV-010",
+    "study": {
+      "authors": "Pellegrini C, Lecci S, Lüthi A, Astori S",
+      "year": 2016,
+      "title": "Suppression of sleep spindle rhythmogenesis in mice with deletion of CaV3.2 and CaV3.3 T-type Ca²⁺ channels",
+      "journal": "Sleep 39(4):875–885",
+      "pmcid": "PMC4791621",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4791621/",
+      "status": "Published Peer-Reviewed Article"
+    },
+    "experiment": {
+      "species": "Mouse",
+      "strain": "CaV3.2−/− single KO & CaV3.2−/−;CaV3.3−/− double KO (CaV3.DKO) vs. WT",
+      "ageGroups": "Juvenile slice & Adult chronic in vivo sleep EEG",
+      "brainRegion": "Thalamic Reticular Nucleus (nRt / TRN) – Thalamocortical Loop",
+      "cellType": "nRt GABAergic Pacemaker Neurons"
+    },
+    "observation": {
+      "metric": "Complete elimination of nRt T-current and NREM→REM transition σ-power surge + slow-wave modulation",
+      "values": "NREM-to-REM σ power surge drops from 570 ± 43% in WT to 438 ± 15% in CaV3.2KO and is further suppressed in CaV3.DKO alongside altered NREM slow-wave rhythmogenesis",
+      "unit": "% baseline σ power surge",
+      "errorType": "Mean ± SEM across genotype cohorts"
+    },
+    "sample": {
+      "animalN": "WT, CaV3.2KO, and CaV3.DKO in vivo EEG & slice cohorts",
+      "subUnitN": "Intrathalamic slice + 24-h polysomnography"
+    },
+    "provenance": {
+      "location": "Results & Figs. 1–5 (PMC4791621)",
+      "extraction": "Verified directly from PMC4791621 full text (separated as independent study record)"
+    },
+    "interpretation": {
+      "authorConclusion": "While CaV3.3 dominates nRt spindle rhythmogenesis, co-deleting residual CaV3.2 channels further suppresses spindle surges and alters NREM slow-wave balance via weakened nRt→TC inhibition.",
+      "limitations": "Constitutive double-channel deletion also affects non-thalamic CaV3.2 expression sites."
+    },
+    "modelMapping": {
+      "targetParam": "W_TR Coupling between Spindle Pacemaker & Slow-Wave Gain",
+      "equationRole": "Coupled TC–TRN inhibitory feedback modulating both σ (10–15 Hz) and δ (0.5–4 Hz) regimes",
+      "mappingType": "Direct Coupled-Oscillator Constraint",
+      "assumptions": "Shows TRN burst loss perturbs not only σ spindles but also slow-wave dynamics via reduced inhibitory rebound drive onto TC relay cells."
+    },
+    "verification": {
+      "expQuality": "High (Single vs. Double T-Channel Genetic Dissection)",
+      "mappingConf": "High for Intrathalamic TC–TRN Loop Coupling",
+      "reviewStatus": "Primary-Paper Verified (v7.1)"
+    }
+  }
+]

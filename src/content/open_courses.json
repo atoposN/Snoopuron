@@ -1,0 +1,617 @@
+[
+  {
+    "trackId": "oc-track-bio",
+    "trackShort": "1. Cellular & Systems Neurobiology (4)",
+    "trackLabel": "Track 1 · Cellular, Molecular & Systems Neurobiology",
+    "modules": [
+      {
+        "id": "oc-mit-901",
+        "trackId": "oc-track-bio",
+        "code": "MIT 9.01",
+        "shortTitle": "MIT 9.01 · Intro to Neuroscience",
+        "title": "MIT 9.01 — Introduction to Neuroscience",
+        "institution": "Massachusetts Institute of Technology (MIT OpenCourseWare)",
+        "instructors": "Prof. Mark F. Bear & Prof. Sebastian Seung",
+        "level": "Undergraduate Core",
+        "accessType": "MIT OCW · Free Lecture Notes & Exams",
+        "formats": [
+          "Lecture Notes",
+          "Exams & Solutions",
+          "Syllabus"
+        ],
+        "primaryUrl": "https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/",
+        "secondaryUrl": "https://ocw.mit.edu/courses/9-01-neuroscience-and-behavior-fall-2003/",
+        "secondaryLabel": "MIT 9.01 Archive (2003 Notes & Quizzes)",
+        "textbookAnchor": "Bear, Connors & Paradiso, Neuroscience: Exploring the Brain; Liqun Luo, Principles of Neurobiology",
+        "prerequisites": "Introductory biology and basic general chemistry",
+        "overview": "Foundational MIT Brain and Cognitive Sciences survey covering membrane bioelectricity, synaptic transmission, neuroanatomy, sensory pathways (vision, audition, somatosensation), motor control, hypothalamic homeostasis, and synaptic plasticity.",
+        "syllabusTopics": [
+          "Resting & action potentials: Nernst equilibrium, Goldman–Hodgkin–Katz equation, voltage-gated Na+/K+ channels",
+          "Chemical & electrical synapses, SNARE vesicle fusion, ionotropic (AMPA/NMDA/GABAA) vs. metabotropic GPCR signaling",
+          "Central visual, auditory, vestibular, somatosensory, and olfactory circuit organization",
+          "Spinal motor units, basal ganglia action selection, cerebellar error learning, sleep/arousal & hippocampal LTP/LTD"
+        ],
+        "linkedCardIds": [
+          "kc7-luo-01a",
+          "kc7-luo-02a",
+          "kc7-luo-02b",
+          "kc7-luo-03a",
+          "kc7-luo-03b",
+          "kc7-luo-04a",
+          "kc7-luo-08a",
+          "kc7-luo-11a"
+        ],
+        "mathSimId": "rc",
+        "labLabel": "Test GHK & Passive RC Membrane in Math Lab →"
+      },
+      {
+        "id": "oc-harvard-mcb80x",
+        "trackId": "oc-track-bio",
+        "code": "Harvard MCB80x",
+        "shortTitle": "Harvard MCB80x · Fundamentals of Neuro",
+        "title": "HarvardX MCB80x — Fundamentals of Neuroscience (Parts 1–3)",
+        "institution": "Harvard University (HarvardX / edX)",
+        "instructors": "Prof. David Cox & Harvard MCB Faculty",
+        "level": "Undergraduate / Beginning Graduate",
+        "accessType": "Free Audit Track · Video + Interactive Labs",
+        "formats": [
+          "Video Lectures",
+          "Interactive Animations",
+          "Problem Sets"
+        ],
+        "primaryUrl": "https://www.edx.org/bachelors/microbachelors/harvardx-introduction-to-neuroscience",
+        "secondaryUrl": "https://ocw.mit.edu/courses/9-01-introduction-to-neuroscience-fall-2007/",
+        "secondaryLabel": "Companion MIT 9.01 Problem Sets",
+        "textbookAnchor": "Kandel et al., Principles of Neural Science; Luo, Principles of Neurobiology 2e Ch. 2–6",
+        "prerequisites": "High-school/college biology, basic Ohm's/Kirchhoff's circuit laws",
+        "overview": "Three-part modular Harvard sequence progressing from passive membrane cable properties and single-neuron electrophysiology (Part 1) to small synaptic microcircuits and neuromodulation (Part 2) and sensory/systems perception (Part 3).",
+        "syllabusTopics": [
+          "Part 1 (Electrical Properties): Passive RC membrane, dendritic cable length constant λ, Hodgkin–Huxley action potential propagation & myelination",
+          "Part 2 (Neurons & Networks): Excitation–inhibition circuit motifs, dendritic integration, GPCR neuromodulators",
+          "Part 3 (The Brain): Retinal phototransduction, V1 receptive fields, auditory cochlea, motor hierarchies"
+        ],
+        "linkedCardIds": [
+          "kc7-luo-02a",
+          "kc7-luo-02b",
+          "kc7-luo-03b",
+          "kc7-luo-04a",
+          "kc7-luo-04b",
+          "kc7-luo-06a",
+          "kc7-da-05a"
+        ],
+        "mathSimId": "hh4",
+        "labLabel": "Simulate 4D Hodgkin–Huxley Action Potentials →"
+      },
+      {
+        "id": "oc-stanford-luo",
+        "trackId": "oc-track-bio",
+        "code": "Stanford / Luo 2e",
+        "shortTitle": "Liqun Luo 2e · Companion Resources",
+        "title": "Stanford BIO 154 Framework — Principles of Neurobiology (2nd Ed.) Open Student Companion",
+        "institution": "Stanford University / Garland Science & CRC Press",
+        "instructors": "Prof. Liqun Luo",
+        "level": "Upper-Division Undergraduate & PhD Core",
+        "accessType": "Official Open Companion · Animations & Figures",
+        "formats": [
+          "40+ Narrated Movies",
+          "Figure Outlines",
+          "Glossary"
+        ],
+        "primaryUrl": "https://www.routledge.com/cw/luo",
+        "secondaryUrl": "https://www.addgene.org/guides/aav/",
+        "secondaryLabel": "Addgene Viral Vectors & Optogenetics Guide",
+        "textbookAnchor": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2020/2021), Ch. 1–14",
+        "prerequisites": "Cell & molecular biology",
+        "overview": "Discovery-oriented neurobiology curriculum emphasizing 'how we know what we know'—integrating molecular genetics, axon guidance, circuit assembly, viral/recombinase tools (Ch. 14), sensory/motor systems, internal states, and developmental critical periods.",
+        "syllabusTopics": [
+          "Ways of Exploring (Ch. 1 & Ch. 14): AAV/Lentivirus/Rabies tracing, Cre/Flp DIO & INTRSECT, MADM mosaics, TRAP2, optogenetics & 2P GCaMP",
+          "Wiring the Nervous System (Ch. 5 & Ch. 7): Neural tube morphogens, inside-out cortical migration, EphA/Ephrin-A maps, Netrin/Slit/Robo3 midline switch, C1q microglial pruning",
+          "Internal States & Plasticity (Ch. 9–11): Hypothalamic AgRP/POMC feeding, sleep–wake flip-flop & TRN spindles, NMDAR CaMKII LTP/LTD"
+        ],
+        "linkedCardIds": [
+          "kc7-luo-05a",
+          "kc7-luo-05b",
+          "kc7-luo-07a",
+          "kc7-luo-07b",
+          "kc7-luo-09a",
+          "kc7-luo-09b",
+          "kc7-luo-14a",
+          "kc7-luo-14b",
+          "kc7-luo-14c",
+          "kc7-luo-14d"
+        ],
+        "labTab": "protocols",
+        "labLabel": "Open Lab Protocols & Mouse Viral Site Search →"
+      },
+      {
+        "id": "oc-duke-medneuro",
+        "trackId": "oc-track-bio",
+        "code": "Duke MedNeuro",
+        "shortTitle": "Duke · Medical Neuroscience",
+        "title": "Duke University — Medical Neuroscience",
+        "institution": "Duke University School of Medicine (Coursera)",
+        "instructors": "Prof. Leonard E. White",
+        "level": "Graduate / Medical School Core",
+        "accessType": "Free Audit Track · Video Lectures & Brain Atlas Notes",
+        "formats": [
+          "Video Lectures",
+          "Neuroanatomy Labs",
+          "Clinical Cases"
+        ],
+        "primaryUrl": "https://www.coursera.org/learn/medical-neuroscience",
+        "secondaryUrl": "https://alleninstitute.org/",
+        "secondaryLabel": "Allen Brain Reference Atlases",
+        "textbookAnchor": "Purves et al., Neuroscience (Sinauer / Oxford University Press)",
+        "prerequisites": "Mammalian anatomy and cellular physiology",
+        "overview": "Rigorous human and mammalian neuroanatomy & systems physiology curriculum linking 3D gross/sectional brain anatomy, brainstem cranial nuclei, ascending sensory tracts, corticospinal/basal-ganglia/cerebellar loops, and thalamocortical state control.",
+        "syllabusTopics": [
+          "Surface and cross-sectional neuroanatomy of cerebral cortex, internal capsule, thalamus, brainstem, and spinal cord",
+          "Ascending dorsal-column/medial-lemniscus vs. spinothalamic pathways and cranial nerve nuclei",
+          "Upper vs. lower motor neuron syndromes, basal ganglia direct/indirect loops, cerebellum, and limbic/autonomic integration"
+        ],
+        "linkedCardIds": [
+          "kc7-luo-01b",
+          "kc7-luo-06b",
+          "kc7-luo-08a",
+          "kc7-luo-08b",
+          "kc7-luo-09b",
+          "kc7-luo-13a"
+        ],
+        "labTab": "resources",
+        "labLabel": "Explore Brain Atlases & Open Datasets →"
+      }
+    ]
+  },
+  {
+    "trackId": "oc-track-comp",
+    "trackShort": "2. Computational & Theoretical Neuro (5)",
+    "trackLabel": "Track 2 · Computational & Theoretical Neuroscience",
+    "modules": [
+      {
+        "id": "oc-nma-compneuro",
+        "trackId": "oc-track-comp",
+        "code": "Neuromatch CN",
+        "shortTitle": "Neuromatch · Computational Neuroscience",
+        "title": "Neuromatch Academy — Computational Neuroscience (NMA-CN)",
+        "institution": "Neuromatch Open Education Consortium",
+        "instructors": "100+ Global Computational Neuroscience Faculty (CC-BY 4.0)",
+        "level": "Upper Undergraduate / PhD Hands-On Core",
+        "accessType": "100% Open Access (CC-BY 4.0) · Colab + Videos",
+        "formats": [
+          "Video Lectures",
+          "Google Colab Python",
+          "Project Datasets"
+        ],
+        "primaryUrl": "https://compneuro.neuromatch.io/",
+        "secondaryUrl": "https://github.com/NeuromatchAcademy/course-content",
+        "secondaryLabel": "GitHub Jupyter Notebooks (CC-BY 4.0)",
+        "textbookAnchor": "Dayan & Abbott, Theoretical Neuroscience; Gerstner et al., Neuronal Dynamics",
+        "prerequisites": "Python (NumPy/Matplotlib), linear algebra, calculus, probability & statistics (W0 math/Python refreshers included)",
+        "overview": "Three-week intensive open-source computational neuroscience curriculum combining conceptual lectures with executable Python/Colab tutorials on real Steinmetz Neuropixels, Allen Brain Observatory, and HCP fMRI datasets.",
+        "syllabusTopics": [
+          "Week 1 (Model Types & Machine Learning): What/How/Why models, PSTH/ISI statistics, Linear/GLM encoding & decoding, dimensionality reduction (PCA)",
+          "Week 2 (Dynamical Systems & Stochastic Processes): Linear systems & eigenvalues, Wilson–Cowan biological neuron networks, Markov chains, Drift-Diffusion & Kalman filtering",
+          "Week 3 (Control, RL & Real Data): Optimal control, Temporal-Difference Reinforcement Learning, causal inference in neural circuits"
+        ],
+        "linkedCardIds": [
+          "kc7-da-01a",
+          "kc7-da-01b",
+          "kc7-da-02a",
+          "kc7-da-03a",
+          "kc7-da-03b",
+          "kc7-da-07b",
+          "kc7-da-09a"
+        ],
+        "mathSimId": "ei",
+        "labLabel": "Run Wilson–Cowan E/I & Jacobian Lab →"
+      },
+      {
+        "id": "oc-epfl-gerstner",
+        "trackId": "oc-track-comp",
+        "code": "EPFL BIO-465",
+        "shortTitle": "EPFL Gerstner · Neuronal Dynamics",
+        "title": "EPFL — Neuronal Dynamics: From Single Neurons to Networks and Models of Cognition",
+        "institution": "École Polytechnique Fédérale de Lausanne (EPFL)",
+        "instructors": "Prof. Wulfram Gerstner, W. M. Kistler, R. Naud & L. Paninski",
+        "level": "Graduate / Quantitative Undergraduate",
+        "accessType": "100% Free Full Online Textbook + Video + Python",
+        "formats": [
+          "Free Online Book",
+          "Video Lectures",
+          "Python/Brian2 Labs"
+        ],
+        "primaryUrl": "https://neuronaldynamics.epfl.ch/",
+        "secondaryUrl": "https://neuronaldynamics.epfl.ch/online/",
+        "secondaryLabel": "Read Full HTML Textbook Online (Ch. 1–20)",
+        "textbookAnchor": "Gerstner et al., Neuronal Dynamics (Cambridge Univ. Press, Open Web Edition)",
+        "prerequisites": "Ordinary differential equations, linear algebra, basic probability, Python",
+        "overview": "Gold-standard biophysical and dynamical systems course progressing from LIF/AdEx/Hodgkin–Huxley single-neuron bifurcations to phase-plane reduction, synaptic plasticity, mean-field population density equations, Hopfield/ring attractors, and perceptual decision networks.",
+        "syllabusTopics": [
+          "Part I (Single Neurons): Leaky & Nonlinear Exponential/Quadratic Integrate-and-Fire, Hodgkin–Huxley, dendritic cable theory, 2D phase-plane Type I (SNIC) vs. Type II (Hopf) excitability",
+          "Part II–III (Populations & Mean-Field): Stochastic spike trains, Stein/Campbell shot noise, Fokker–Planck / Siegert mean-field rate transfer, asynchronous irregular E/I balance",
+          "Part IV (Memory & Cognition): Hopfield associative memory, continuous bump attractors, STDP learning rules, competing attractor decision dynamics"
+        ],
+        "linkedCardIds": [
+          "kc7-da-05a",
+          "kc7-da-05b",
+          "kc7-da-06a",
+          "kc7-da-06b",
+          "kc7-da-07a",
+          "kc7-da-07b",
+          "kc7-da-08b"
+        ],
+        "mathSimId": "hh",
+        "labLabel": "Explore 2D Phase-Plane & Nullclines in Math Lab →"
+      },
+      {
+        "id": "oc-mit-940",
+        "trackId": "oc-track-comp",
+        "code": "MIT 9.40",
+        "shortTitle": "MIT 9.40 · Intro to Neural Computation",
+        "title": "MIT 9.40 — Introduction to Neural Computation",
+        "institution": "Massachusetts Institute of Technology (MIT OpenCourseWare)",
+        "instructors": "Prof. Michale Fee & Dr. Daniel Zysman",
+        "level": "Undergraduate Core",
+        "accessType": "MIT OCW · Full Video Lectures & PDF Slides",
+        "formats": [
+          "23 Video Lectures",
+          "Lecture PDFs",
+          "Coding Topics"
+        ],
+        "primaryUrl": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/",
+        "secondaryUrl": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/video_galleries/lecture-videos/",
+        "secondaryLabel": "Watch Full MIT 9.40 Lecture Videos",
+        "textbookAnchor": "Dayan & Abbott, Theoretical Neuroscience Ch. 1–7",
+        "prerequisites": "Calculus, introductory physics (electricity), basic linear algebra & programming",
+        "overview": "Crystal-clear first course in quantitative neural computation built from first physical principles: ionic random-walk diffusion, Nernst/Ohm membrane circuits, HH & integrate-and-fire ODEs, Poisson spike trains, reverse-correlation receptive fields, SVD/PCA, and recurrent network eigenvalues.",
+        "syllabusTopics": [
+          "Fick's diffusion law, Nernst electrodiffusion, passive RC membrane filtering, and Hodgkin–Huxley conductance dynamics",
+          "Spike sorting, PSTHs, tuning curves, homogeneous/inhomogeneous Poisson statistics, and linear convolution",
+          "Spike-triggered average (STA), visual/auditory spectrotemporal receptive fields, PCA/SVD dimensionality reduction, and recurrent network attractors"
+        ],
+        "linkedCardIds": [
+          "kc7-da-01a",
+          "kc7-da-01b",
+          "kc7-da-02a",
+          "kc7-da-02b",
+          "kc7-da-05a",
+          "kc7-da-06a",
+          "kc7-da-07a"
+        ],
+        "mathSimId": "ring",
+        "labLabel": "Simulate Continuous Ring Attractor Memory →"
+      },
+      {
+        "id": "oc-uw-compneuro",
+        "trackId": "oc-track-comp",
+        "code": "UW CompNeuro",
+        "shortTitle": "UW Rao & Fairhall · Comp Neuroscience",
+        "title": "University of Washington — Computational Neuroscience",
+        "institution": "University of Washington (Coursera)",
+        "instructors": "Prof. Rajesh P. N. Rao & Prof. Adrienne Fairhall",
+        "level": "Advanced Undergraduate / Beginning Graduate",
+        "accessType": "Free Audit Track · Video Lectures + Python/MATLAB",
+        "formats": [
+          "Video Lectures",
+          "Coding Quizzes",
+          "Dayan & Abbott Aligned"
+        ],
+        "primaryUrl": "https://www.coursera.org/learn/computational-neuroscience",
+        "secondaryUrl": "https://compneuro.neuromatch.io/",
+        "secondaryLabel": "Companion Neuromatch Colab Exercises",
+        "textbookAnchor": "Dayan & Abbott, Theoretical Neuroscience (MIT Press, 2001), Ch. 1–10",
+        "prerequisites": "Linear algebra, calculus, basic probability, Python or MATLAB",
+        "overview": "Concise 8-week lecture course closely mirroring Dayan & Abbott's Theoretical Neuroscience—ideal for structured video walkthroughs of reverse correlation, Shannon mutual information, ROC/Bayesian decoding, compartmental models, Hebbian PCA/Oja plasticity, and actor-critic dopamine RL.",
+        "syllabusTopics": [
+          "Descriptive, mechanistic, and interpretive models; STA, STC, and LNP receptive-field estimation",
+          "Signal detection theory (ROC, d'), Population vector / ML / MAP Bayesian decoding, and Shannon Mutual Information bounds",
+          "Cable equation, Rall's dendritic rules, Hebbian covariance/Oja/BCM plasticity, Olshausen–Field sparse coding, and TD reinforcement learning"
+        ],
+        "linkedCardIds": [
+          "kc7-da-02a",
+          "kc7-da-03a",
+          "kc7-da-03b",
+          "kc7-da-04a",
+          "kc7-da-08a",
+          "kc7-da-09a",
+          "kc7-da-10a"
+        ],
+        "mathSimId": "tdrl",
+        "labLabel": "Run Dopamine TD-RL Prediction Error Lab →"
+      },
+      {
+        "id": "oc-nma-neuroai",
+        "trackId": "oc-track-comp",
+        "code": "Neuromatch NeuroAI",
+        "shortTitle": "Neuromatch · NeuroAI & Deep Learning",
+        "title": "Neuromatch Academy — NeuroAI & Deep Learning for Neuroscience",
+        "institution": "Neuromatch Open Education Consortium",
+        "instructors": "Global NeuroAI Faculty Consortium (CC-BY 4.0)",
+        "level": "Graduate / Advanced",
+        "accessType": "100% Open Access (CC-BY 4.0) · PyTorch Colab",
+        "formats": [
+          "Coursebook",
+          "PyTorch Colab",
+          "Video Tutorials"
+        ],
+        "primaryUrl": "https://neuroai.neuromatch.io/",
+        "secondaryUrl": "https://deeplearning.neuromatch.io/",
+        "secondaryLabel": "Neuromatch Deep Learning Coursebook",
+        "textbookAnchor": "Dayan & Abbott Ch. 7, 9, 10 + Modern Task-Optimized RNN/CNN Literature",
+        "prerequisites": "Computational neuroscience fundamentals, linear algebra, Python & PyTorch basics",
+        "overview": "Advanced open curriculum bridging biological neural circuits and artificial intelligence: representational similarity analysis (RSA/CKA), task-optimized sensory CNNs and cognitive RNNs, predictive/sparse coding, credit assignment, and embodied RL agents.",
+        "syllabusTopics": [
+          "Comparing biological and artificial representations: linear probes, RSA, and dynamical manifold geometry",
+          "Task-trained Recurrent Neural Networks (RNNs) as mechanistic hypotheses for prefrontal working memory and motor cortex",
+          "Unsupervised generative representations, predictive coding, and biologically plausible local learning rules"
+        ],
+        "linkedCardIds": [
+          "kc7-da-04a",
+          "kc7-da-07a",
+          "kc7-da-08a",
+          "kc7-da-09a",
+          "kc7-da-10a"
+        ],
+        "mathSimId": "ddm",
+        "labLabel": "Test Drift-Diffusion Decision Bounds →"
+      }
+    ]
+  },
+  {
+    "trackId": "oc-track-data",
+    "trackShort": "3. Neural Data, Neuropixels & Imaging (5)",
+    "trackLabel": "Track 3 · Neural Data Analysis, Electrophysiology & Calcium Imaging",
+    "modules": [
+      {
+        "id": "oc-bu-kramer",
+        "trackId": "oc-track-data",
+        "code": "BU Case Studies",
+        "shortTitle": "Kramer & Eden · Neural Data in Python",
+        "title": "Case Studies in Neural Data Analysis — Python for the Practicing Neuroscientist",
+        "institution": "Boston University (MIT Press Open Python Companion)",
+        "instructors": "Prof. Mark A. Kramer, Prof. Uri T. Eden & Emily Schlafly",
+        "level": "Undergraduate / Experimental & Computational PhD",
+        "accessType": "100% Open Jupyter Book + Executable Binder",
+        "formats": [
+          "Jupyter Book",
+          "Live Binder Python",
+          "Real EEG/Spike Data"
+        ],
+        "primaryUrl": "https://mark-kramer.github.io/Case-Studies-Python/intro.html",
+        "secondaryUrl": "https://github.com/Mark-Kramer/Case-Studies-Python",
+        "secondaryLabel": "GitHub Notebooks & Neural Datasets",
+        "textbookAnchor": "Kramer & Eden, Case Studies in Neural Data Analysis (MIT Press)",
+        "prerequisites": "Basic Python and introductory statistics",
+        "overview": "Data-first practical course teaching rigorous spectral and statistical neuroscience methods directly on real hippocampal place-cell spikes, ECoG/EEG rhythms, ERP trials, and cross-frequency coupled LFP recordings.",
+        "syllabusTopics": [
+          "Event-Related Potentials (ERPs), bootstrap confidence intervals, and multiple-comparison permutation testing",
+          "Fourier spectral analysis, Hann/Slepian multitaper PSD estimation, Nyquist aliasing, and time-frequency spectrograms",
+          "Coherence between field potentials, Point-Process Generalized Linear Models (GLMs) for hippocampal place cells, and phase-amplitude coupling (CFC)"
+        ],
+        "linkedCardIds": [
+          "kc7-da-01a",
+          "kc7-da-01b",
+          "kc7-da-02a",
+          "kc7-luo-12a",
+          "kc7-luo-14e"
+        ],
+        "labTab": "protocols",
+        "labLabel": "View EEG Welch/Multitaper & YASA SOPs →"
+      },
+      {
+        "id": "oc-ucl-neuropixels",
+        "trackId": "oc-track-data",
+        "code": "UCL Neuropixels",
+        "shortTitle": "UCL Carandini & Harris · Neuropixels",
+        "title": "UCL Cortexlab — Annual Neuropixels & High-Density Electrophysiology Course",
+        "institution": "University College London (UCL Faculty of Brain Sciences)",
+        "instructors": "Prof. Matteo Carandini, Prof. Kenneth D. Harris & International Faculty",
+        "level": "Experimental & Systems PhD / Postdoc",
+        "accessType": "100% Free Video Lectures & Open Pipeline Guides",
+        "formats": [
+          "Full Lecture Videos",
+          "Surgical & Sorting Guides",
+          "Python Tools"
+        ],
+        "primaryUrl": "https://www.ucl.ac.uk/brain-sciences/neuropixels/training/2025-neuropixels-course",
+        "secondaryUrl": "https://github.com/MouseLand/Kilosort",
+        "secondaryLabel": "Kilosort4 Drift-Corrected Spike Sorting",
+        "textbookAnchor": "Liqun Luo 2e Ch. 14 (§14.20–14.22); Dayan & Abbott Ch. 1–3",
+        "prerequisites": "Systems neuroscience or in vivo electrophysiology interest",
+        "overview": "Comprehensive open training from the pioneers of Neuropixels experiments covering probe electronics, acute and chronic mouse implantation, referencing & ground noise reduction, Kilosort drift tracking, Phy/Bombcell unit curation, histological probe-track registration to Allen CCF, and high-dimensional spike analysis.",
+        "syllabusTopics": [
+          "Neuropixels 1.0 & 2.0 hardware architecture, headplate/craniotomy planning, and chronic recoverable implants",
+          "Spike sorting with Kilosort, axial tissue drift registration, refractory ISI contamination & Bombcell automated unit QC",
+          "Histological DiI/DiO track reconstruction in Allen CCFv3 and population manifold / behavioral decoding pipelines"
+        ],
+        "linkedCardIds": [
+          "kc7-luo-14e",
+          "kc7-luo-14f",
+          "kc7-da-01a",
+          "kc7-da-03b"
+        ],
+        "labTab": "protocols",
+        "labLabel": "Check Surgery & Stereotaxic Viral Search →"
+      },
+      {
+        "id": "oc-allen-swdb",
+        "trackId": "oc-track-data",
+        "code": "Allen SWDB",
+        "shortTitle": "Allen Institute · Dynamic Brain & SDK",
+        "title": "Allen Institute — Summer Workshop on the Dynamic Brain (SWDB) & Python Bootcamp",
+        "institution": "Allen Institute for Brain Science & University of Washington",
+        "instructors": "Allen Institute Neural Dynamics & Cell Types Scientists",
+        "level": "Graduate / Postdoc Hands-On",
+        "accessType": "Open GitHub Jupyter Bootcamp & AllenSDK Tutorials",
+        "formats": [
+          "Jupyter Notebooks",
+          "AllenSDK API",
+          "2P & Neuropixels Data"
+        ],
+        "primaryUrl": "https://allensdk.readthedocs.io/en/latest/examples.html",
+        "secondaryUrl": "https://github.com/AllenInstitute/python_bootcamp",
+        "secondaryLabel": "Allen SWDB Scientific Python Bootcamp",
+        "textbookAnchor": "Allen Brain Observatory (2P GCaMP & Visual Coding Neuropixels) + Cell Types Atlas",
+        "prerequisites": "Basic Python",
+        "overview": "Official open notebooks and Python bootcamp materials for querying and analyzing the Allen Institute's massive standardized mouse datasets—including 2-photon GCaMP6/8 Visual Behavior, multi-area Visual Coding Neuropixels, mouse connectivity atlas, and patch-seq transcriptomic cell types.",
+        "syllabusTopics": [
+          "Scientific Python stack (NumPy, SciPy, Pandas, Matplotlib, Scikit-Learn) tailored to NWB neurophysiology files",
+          "Querying Allen Visual Coding 2-Photon & Neuropixels sessions: running speed, pupil arousal, optotagging Cre+ interneurons",
+          "Cross-referencing viral anterograde projection density in Allen CCFv3 with single-cell transcriptomic taxonomies"
+        ],
+        "linkedCardIds": [
+          "kc7-luo-04b",
+          "kc7-luo-14b",
+          "kc7-luo-14e",
+          "kc7-da-02b"
+        ],
+        "labTab": "resources",
+        "labLabel": "Browse Allen CCF & Open Datasets →"
+      },
+      {
+        "id": "oc-ibl-data",
+        "trackId": "oc-track-data",
+        "code": "IBL Brain-Wide",
+        "shortTitle": "IBL · Brain-Wide Map & ONE/NWB Tutorials",
+        "title": "International Brain Laboratory (IBL) — Brain-Wide Map & Reproducible Electrophysiology Tutorials",
+        "institution": "International Brain Laboratory Consortium",
+        "instructors": "IBL Data & Reproducibility Working Group",
+        "level": "Graduate / Systems & Computational Research",
+        "accessType": "100% Open ONE-API & NWB Jupyter Tutorials",
+        "formats": [
+          "Python Tutorials",
+          "NWB/DANDI Data",
+          "Psychometric Models"
+        ],
+        "primaryUrl": "https://www.internationalbrainlab.com/data",
+        "secondaryUrl": "https://github.com/int-brain-lab/nma-ibl",
+        "secondaryLabel": "IBL × Neuromatch Colab Notebooks",
+        "textbookAnchor": "IBL Brain-Wide Decision Map (600+ Neuropixels insertions across 270+ mouse brain regions)",
+        "prerequisites": "Python (NumPy, Matplotlib)",
+        "overview": "Open tutorial suite teaching standardized reproducible workflows across hundreds of brain-wide mouse Neuropixels recordings during perceptual decision-making, prior-bias Bayesian modeling, and cross-laboratory replication benchmarks.",
+        "syllabusTopics": [
+          "Streaming standardized mouse behavior and spike-sorted Neuropixels sessions via ONE-API and DANDI NWB",
+          "Fitting psychometric curves and trial-by-trial Bayesian prior / reinforcement-learning behavioral models",
+          "Cross-region neural decoding of sensory stimulus, choice, movement kinematics, and reward feedback"
+        ],
+        "linkedCardIds": [
+          "kc7-da-03a",
+          "kc7-da-03b",
+          "kc7-da-09a",
+          "kc7-luo-14f"
+        ],
+        "mathSimId": "ddm",
+        "labLabel": "Simulate Psychometric Decision Accumulation →"
+      },
+      {
+        "id": "oc-mne-caiman",
+        "trackId": "oc-track-data",
+        "code": "MNE · CaImAn · Suite2p",
+        "shortTitle": "MNE-Python & CaImAn / Suite2p Pipelines",
+        "title": "MNE-Python (EEG/MEG/LFP) & CaImAn / Suite2p (1P/2P Calcium Imaging) Official Open Tutorials",
+        "institution": "MNE Community · Flatiron Institute · Janelia / MouseLand",
+        "instructors": "A. Gramfort et al. (MNE) · A. Giovannucci / E. Pnevmatikakis (CaImAn) · M. Pachitariu & C. Stringer (Suite2p)",
+        "level": "Experimental & Computational Researchers",
+        "accessType": "100% Open Source Docs + Demo Jupyter Notebooks",
+        "formats": [
+          "Pipeline Tutorials",
+          "Demo Datasets",
+          "QC Diagnostics"
+        ],
+        "primaryUrl": "https://mne.tools/stable/auto_tutorials/index.html",
+        "secondaryUrl": "https://github.com/flatironinstitute/caiman",
+        "secondaryLabel": "Flatiron CaImAn & MouseLand Suite2p",
+        "textbookAnchor": "Standard open-source pipelines for electrophysiology & optical physiology",
+        "prerequisites": "Python environment (conda / miniforge)",
+        "overview": "Authoritative hands-on tutorial collections for the two dominant experimental modalities: MNE-Python for continuous EEG/LFP/MEG filtering, ICA artifact rejection, multitaper time-frequency & source analysis; and CaImAn/Suite2p for non-rigid motion registration, CNMF/neuropil demixing, and OASIS spike deconvolution.",
+        "syllabusTopics": [
+          "MNE-Python: Zero-phase FIR filtering, re-referencing, artifact annotation/ICA, Morlet wavelets, multitaper PSD, and non-parametric cluster permutation tests",
+          "Suite2p & CaImAn: Piecewise-rigid motion correction, overlapping ROI spatial demixing, neuropil F_neu subtraction (r ≈ 0.7), ΔF/F₀ baseline drift, and OASIS AR(1)/AR(2) deconvolution caveats"
+        ],
+        "linkedCardIds": [
+          "kc7-luo-14e",
+          "kc7-luo-09b",
+          "kc7-da-01a"
+        ],
+        "labTab": "protocols",
+        "labLabel": "Open Suite2p & EEG Preprocessing SOPs →"
+      }
+    ]
+  },
+  {
+    "trackId": "oc-track-cog",
+    "trackShort": "4. Cognitive, Human Brain & Rhythms (2)",
+    "trackLabel": "Track 4 · Cognitive Neuroscience, Human Brain & Neural Oscillations",
+    "modules": [
+      {
+        "id": "oc-mit-913",
+        "trackId": "oc-track-cog",
+        "code": "MIT 9.13",
+        "shortTitle": "MIT 9.13 · Nancy Kanwisher Human Brain",
+        "title": "MIT 9.13 — The Human Brain",
+        "institution": "Massachusetts Institute of Technology (MIT OpenCourseWare)",
+        "instructors": "Prof. Nancy Kanwisher",
+        "level": "Undergraduate / Cognitive & Systems Neuro",
+        "accessType": "MIT OCW · Full Classroom Video Lectures & Assignments",
+        "formats": [
+          "24 Video Lectures",
+          "Experimental Design Project",
+          "Reading Lists"
+        ],
+        "primaryUrl": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/",
+        "secondaryUrl": "https://ocw.mit.edu/courses/9-13-the-human-brain-spring-2019/video_galleries/lecture-videos/",
+        "secondaryLabel": "Watch Full MIT 9.13 Classroom Videos",
+        "textbookAnchor": "Primary empirical journal articles (fMRI, neuropsychology, intracranial ECoG, DNNs)",
+        "prerequisites": "Introductory psychology or neurobiology",
+        "overview": "Celebrated MIT lecture series teaching how to critically read primary cognitive neuroscience papers and design decisive experiments—examining functional specialization vs. distributed coding across high-level vision (faces, scenes, bodies), navigation, number, language, music, and Theory of Mind.",
+        "syllabusTopics": [
+          "Anatomical & functional methods in humans: lesion neuropsychology, BOLD fMRI contrast & experimental design, MVPA, intracranial ECoG, causal stimulation",
+          "Ventral visual stream specialization (FFA, PPA, EBA, VWFA), retinotopic & developmental origins, and comparison with deep convolutional networks",
+          "Entorhinal–hippocampal spatial navigation, parietal number cognition, perisylvian language networks, and mentalizing (TPJ)"
+        ],
+        "linkedCardIds": [
+          "kc7-luo-04b",
+          "kc7-luo-11b",
+          "kc7-luo-13b",
+          "kc7-da-10a"
+        ],
+        "labTab": "searchengine",
+        "labLabel": "Search Primary Cognitive Papers in 5 APIs →"
+      },
+      {
+        "id": "oc-cohen-fieldtrip",
+        "trackId": "oc-track-cog",
+        "code": "Time-Series & Rhythms",
+        "shortTitle": "FieldTrip & Mike X Cohen · Oscillations",
+        "title": "FieldTrip & Mike X Cohen — Analyzing Neural Time-Series Data & Brain Oscillations",
+        "institution": "Donders Institute (FieldTrip Toolbox Open Video Archive)",
+        "instructors": "Prof. Robert Oostenveld, Dr. Mike X Cohen & FieldTrip Faculty",
+        "level": "Graduate / Electrophysiology & Sleep/Oscillation Researchers",
+        "accessType": "100% Free Open Video Lectures & Tutorials",
+        "formats": [
+          "Video Lecture Series",
+          "Time-Frequency Math",
+          "Cluster Stats"
+        ],
+        "primaryUrl": "https://www.fieldtriptoolbox.org/video/",
+        "secondaryUrl": "https://www.fieldtriptoolbox.org/tutorial/",
+        "secondaryLabel": "FieldTrip LFP/EEG/MEG Analysis Tutorials",
+        "textbookAnchor": "Mike X Cohen, Analyzing Neural Time Series Data (MIT Press)",
+        "prerequisites": "Basic Fourier/complex numbers and linear algebra",
+        "overview": "Deep methodological video archive covering complex Morlet wavelets, filter-Hilbert instantaneous phase and amplitude envelope extraction, inter-trial phase clustering (ITPC), debiased phase-synchronization (wPLI), Granger causality, 1/f aperiodic vs. periodic oscillation separation, and cluster-based non-parametric permutation testing.",
+        "syllabusTopics": [
+          "Dot products, Discrete Fourier Transform, complex Morlet wavelet convolution, and time–frequency uncertainty trade-offs",
+          "Bandpass filter-Hilbert pitfalls (ringing artifacts, spurious phase slips when oscillation peak is absent above 1/f background)",
+          "Inter-regional phase-locking (PLV, Pairwise Phase Consistency, wPLI against volume conduction) and cluster-based permutation statistics"
+        ],
+        "linkedCardIds": [
+          "kc7-luo-09b",
+          "kc7-da-07b",
+          "kc7-da-01b"
+        ],
+        "mathSimId": "meanfield",
+        "labLabel": "Explore Spectral Power & Shot-Noise Lab →"
+      }
+    ]
+  }
+]

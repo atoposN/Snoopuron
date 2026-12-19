@@ -1,0 +1,1167 @@
+[
+  {
+    "id": "kc7-luo-01a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 1",
+    "lessonId": "oc-mit-901",
+    "code": "Luo Ch. 1.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Dynamic Polarization & Dendrodendritic / DRG Exceptions",
+    "essence": "Most neurons route signals Dendrite → AIS → Axon Terminal, except where ultra-fast local or peripheral conduction favors bypassing that rule.",
+    "diagram": {
+      "type": "systems_plasticity",
+      "variant": "neuron_polarity"
+    },
+    "bullets": [
+      "Canonical Polarity: Mixed-polarity dendritic microtubules collect inputs; uniform (+)-end-out axonal tracks carry output.",
+      "Dendrodendritic Exception: Axonless olfactory granule & retinal amacrine cells release GABA directly from dendrites.",
+      "Pseudounipolar DRG Exception: Peripheral touch/pain endings fire spikes straight into spinal dorsal horn, bypassing the soma."
+    ],
+    "question": "Name two mammalian neuronal types that violate Cajal's dynamic polarization and state why each exception is advantageous.",
+    "answer": "(1) Olfactory bulb granule / retinal amacrine cells form reciprocal dendrodendritic synapses for sub-ms local lateral inhibition without axon delay. (2) Pseudounipolar DRG sensory neurons conduct peripheral spikes directly to spinal cord along a single bifurcated axon without somatic filtering.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 1, §§1.8–1.10, Figs. 1-11 to 1-17",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-mit-901",
+      "oc-stanford-luo"
+    ]
+  },
+  {
+    "id": "kc7-luo-01b",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 1",
+    "lessonId": "oc-mit-901",
+    "code": "Luo Ch. 1.2",
+    "epistemic": "Experimental Methodology & Controls",
+    "title": "Canonical Circuit Motifs & Observation vs. Perturbation Logic",
+    "essence": "Feedforward, lateral, and disinhibitory motifs shape timing and gain; proving causal function requires pairing physiological observation with acute/chronic perturbation.",
+    "diagram": {
+      "type": "systems_plasticity",
+      "variant": "circuit_motifs"
+    },
+    "bullets": [
+      "Feedforward Inhibition (A→E & A→I⊣E): Delayed disynaptic GABA (~2 ms) enforces sharp spike coincidence detection.",
+      "Disinhibition (VIP ⊣ SST ⊣ Pyr): Inhibiting tonic SST interneurons opens a permissive gate for dendritic plasticity.",
+      "Compensation vs. Diaschisis: Chronic KO risks homeostatic false negatives; sudden ms opto silencing risks off-target diaschisis."
+    ],
+    "question": "Why can sudden millisecond optogenetic silencing abolish a behavior that recovers completely days after a permanent lesion of the same area?",
+    "answer": "Abrupt withdrawal of baseline tonic excitation transiently drops permissive downstream circuits below threshold (acute diaschisis, Otchy et al., 2015), whereas after a permanent lesion downstream excitability homeostatically re-equilibrates.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 1, §§1.11–1.14, Fig. 1-19 (pp. 19–25)",
+    "epistemic_type": "experimental_methodology",
+    "linkedCourseIds": [
+      "oc-mit-901",
+      "oc-stanford-luo"
+    ]
+  },
+  {
+    "id": "kc7-luo-02a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 2",
+    "lessonId": "oc-harvard-mcb80x",
+    "code": "Luo Ch. 2.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Nernst / GHK Resting Potential & Passive Dendritic Cable Filter",
+    "essence": "Na+/K+ pumps + dominant K+ leak establish V_rest ≈ −70 mV, while membrane RC capacitance and axial resistance filter subthreshold signals via τ_m and λ.",
+    "diagram": {
+      "type": "synapse_vesicle",
+      "variant": "rc_nernst"
+    },
+    "bullets": [
+      "Ionic Equilibria (37 °C): E_K ≈ −90 mV, E_Cl (adult) ≈ −75 mV, E_Na ≈ +60 mV, E_Ca ≈ +125 mV.",
+      "Time Constant (τ_m = R_m · C_m ≈ 10–30 ms): Sets the temporal window for sequential EPSP summation.",
+      "Length Constant (λ = √(d · R_m / 4 R_i)): Grows with √diameter; shunting inhibition drops R_m to shrink both τ_m and λ."
+    ],
+    "question": "How does opening somatic/dendritic shunting GABAA channels alter both τ_m and λ?",
+    "answer": "Opening GABAA channels drops effective membrane resistance R_m, which simultaneously shortens τ_m = R_m·C_m (faster decay, narrower integration window) and reduces λ = √(d·R_m/4R_i) (stronger spatial attenuation).",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 2, §§2.1–2.5, Table 2-1",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-harvard-mcb80x",
+      "oc-mit-901"
+    ]
+  },
+  {
+    "id": "kc7-luo-02b",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 2",
+    "lessonId": "oc-harvard-mcb80x",
+    "code": "Luo Ch. 2.2",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Action Potential NaV / KV Gating Cycle & Saltatory Myelination",
+    "essence": "Regenerative S4-gated NaV activation drives the spike upstroke, terminated in ~1 ms by fast NaV inactivation + delayed KV efflux and sped across internodes by myelin.",
+    "diagram": {
+      "type": "synapse_vesicle",
+      "variant": "action_potential"
+    },
+    "bullets": [
+      "Upstroke vs. Downstroke: Fast NaV (m³) positive feedback depolarizes toward E_Na; NaV h-gate inactivation + KV (n⁴) repolarize.",
+      "Refractory Unidirectionality: Trailing inactivated NaV channels prevent backward spike reflection and cap max firing rate.",
+      "Myelin Physics: Wrapping internodes slashes C_m and raises R_m so current jumps rapidly between NaV1.6 Nodes of Ranvier."
+    ],
+    "question": "Why does myelination switch axonal conduction velocity scaling from v ∝ √d (unmyelinated) to approximately v ∝ d?",
+    "answer": "Myelin thickness scales proportionally with axon diameter d (constant g-ratio ~0.6–0.7), dramatically lowering internodal capacitance and transmembrane leak so electrotonic current charges adjacent Nodes of Ranvier with minimal charge loss.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 2, §§2.6–2.9, Figs. 2-18 to 2-31",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-harvard-mcb80x",
+      "oc-mit-901"
+    ]
+  },
+  {
+    "id": "kc7-luo-03a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 3",
+    "lessonId": "oc-mit-901",
+    "code": "Luo Ch. 3.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Electrical Gap Junctions (Cx36) vs. Ca2+–SNARE Quantal Exocytosis",
+    "essence": "Gap junctions synchronize subthreshold rhythms instantaneously, whereas chemical synapses amplify, invert sign, and adjust quantal weight (N · p_r · q).",
+    "diagram": {
+      "type": "synapse_vesicle",
+      "variant": "elec_vs_chem"
+    },
+    "bullets": [
+      "Cx36 Electrical Pores: ~0 ms bidirectional ohmic coupling phase-locks PV+ basket and TRN GABAergic interneuron networks.",
+      "Ca2+–SNARE Trigger: CaV2.1/2.2 microdomain Ca2+ binds Synaptotagmin-1 to zipper VAMP2 + Syntaxin-1/SNAP-25 in <1 ms.",
+      "Quantal Locus Rule: Presynaptic ↑p_r raises mEPSC frequency & drops PPR; postsynaptic ↑receptors raises mEPSC amplitude q."
+    ],
+    "question": "How does viral expression of Tetanus Toxin Light Chain (AAV-DIO-TeNT) chronically silence synaptic output?",
+    "answer": "TeNT is a zinc protease that cleaves the v-SNARE protein Synaptobrevin-2 (VAMP2), abolishing action-potential-evoked synaptic vesicle fusion without killing the neuron.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 3, §§3.1–3.8, Figs. 3-2 to 3-14",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-mit-901",
+      "oc-harvard-mcb80x"
+    ]
+  },
+  {
+    "id": "kc7-luo-03b",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 3",
+    "lessonId": "oc-mit-901",
+    "code": "Luo Ch. 3.2",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Vesicular H+ Antiporters, AMPA/NMDA & The Developmental KCC2 Shift",
+    "essence": "v-ATPase H+ gradients load VGLUT/VGAT/VMAT2/VAChT vesicles; postsynaptically, NMDA detects coincidence and KCC2 switches GABAA from neonatal excitation to adult inhibition.",
+    "diagram": {
+      "type": "synapse_vesicle",
+      "variant": "ampa_nmda_gaba"
+    },
+    "bullets": [
+      "Vesicular Identity: VGLUT1/2 (Glu, ΔΨ-driven), VGAT (GABA/Gly), VMAT2 (monoamines), VAChT (ACh; cleft AChE cleavage).",
+      "AMPA vs. NMDA: AMPA gives fast 2–5 ms EPSC; NMDA requires Glutamate + Depolarization to expel Mg2+ and pass Ca2+.",
+      "NKCC1 → KCC2 Switch: Neonatal NKCC1 keeps [Cl−]i high (depolarizing GABA); postnatal KCC2 (~P10–P14) extrudes Cl− for inhibition."
+    ],
+    "question": "Why are Vglut1/2-Cre and Vgat-Cre knock-in mice the standard drivers for excitatory and inhibitory neurons?",
+    "answer": "Cytosolic glutamate exists in all cells as a metabolic intermediate; expressing the vesicular transporter VGLUT1/2 or VGAT is what commits a neuron to packaging and releasing glutamate or GABA at synapses.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 3, §§3.12–3.18 & Ch. 7 §7.14",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-mit-901",
+      "oc-harvard-mcb80x"
+    ]
+  },
+  {
+    "id": "kc7-luo-03c",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 3",
+    "lessonId": "oc-mit-901",
+    "code": "Luo Ch. 3.3",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Metabotropic GPCR Cascades (Gs, Gi/o, Gq) & CREB / IEG Transcription",
+    "essence": "Heterotrimeric G-proteins amplify neuromodulator signals to retune ion channels (and drive DREADDs!) while Ca2+/ERK cascades induce nuclear Fos/Arc plasticity genes.",
+    "diagram": {
+      "type": "synapse_vesicle",
+      "variant": "gpcr_cascades"
+    },
+    "bullets": [
+      "Gαs vs. Gαi/o: Gαs → ↑cAMP → PKA; Gαi/o (D2, GABAB, hM4Di, eOPN3) → ↓cAMP + Gβγ opens somatic GIRK & blocks bouton CaV2.",
+      "Gαq (mGluR1/5, M1, hM3Dq): PLCβ cleaves PIP2 (closing KCNQ M-channels → depol) into IP3 (ER Ca2+) + DAG (PKC).",
+      "Synapse-to-Nucleus: CaV1/NMDAR Ca2+ → CaMKIV & MAPK/ERK → Ser133 pCREB → Immediate Early Genes (Fos, Arc, Npas4, Bdnf)."
+    ],
+    "question": "How does a Gi/o-coupled receptor (like GABAB, hM4Di, or eOPN3) silence axon terminals where GIRK K+ channels are scarce?",
+    "answer": "Liberated membrane-delimited Gβγ subunits bind directly to presynaptic CaV2.1/2.2 channels and the SNARE release apparatus (alongside ↓cAMP/PKA), suppressing vesicle fusion.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 3, §§3.19–3.24, Figs. 3-31 to 3-37",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-mit-901",
+      "oc-harvard-mcb80x"
+    ]
+  },
+  {
+    "id": "kc7-luo-04a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 4",
+    "lessonId": "oc-harvard-mcb80x",
+    "code": "Luo Ch. 4.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Retinal Phototransduction (Dark Current) & ON / OFF Bipolar Split",
+    "essence": "Light activates Rhodopsin → Transducin → PDE6 to degrade cGMP and hyperpolarize photoreceptors, splitting into sign-inverting mGluR6 ON and ionotropic OFF bipolars.",
+    "diagram": {
+      "type": "development_wiring",
+      "variant": "phototransduction"
+    },
+    "bullets": [
+      "Dark Current (−40 mV): High dark cGMP holds CNG channels open; 1 photon → PDE6 hydrolyzes >10⁵ cGMP/s → hyperpolarization.",
+      "ON vs. OFF Split: Less glutamate closes AMPA/KA on OFF bipolars (−), but turns off Go-mGluR6 to OPEN TRPM1 on ON bipolars (+).",
+      "Center–Surround Contrast: Horizontal cell lateral feedback subtracts ambient mean luminance at cone terminals."
+    ],
+    "question": "Why do vertebrate rods and cones release MORE glutamate in complete darkness than in bright light?",
+    "answer": "In darkness, high intracellular cGMP keeps cyclic-nucleotide-gated (CNG) Na+/Ca2+ channels open, holding photoreceptors depolarized near −40 mV; light activates PDE6 to degrade cGMP, closing CNG channels and hyperpolarizing the cell.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 4, §§4.2–4.8, Figs. 4-6 to 4-19",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-harvard-mcb80x",
+      "oc-mit-913"
+    ]
+  },
+  {
+    "id": "kc7-luo-04b",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 4",
+    "lessonId": "oc-harvard-mcb80x",
+    "code": "Luo Ch. 4.2",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "V1 Simple / Complex Orientation Selectivity & Dorsal / Ventral Streams",
+    "essence": "Collinear dLGN spots converge onto oriented V1 Simple cells, pool into phase-invariant Complex cells, and diverge into dorsal motion/action and ventral object pathways.",
+    "diagram": {
+      "type": "development_wiring",
+      "variant": "visual_hierarchy"
+    },
+    "bullets": [
+      "Simple vs. Complex (Hubel & Wiesel): Simple cells have segregated ON/OFF oriented bars; Complex cells pool phases across space.",
+      "Mouse vs. Primate V1: Primates form smooth orientation pinwheel columns; mice form a salt-and-pepper mosaic with like-to-like L2/3 synapses.",
+      "Two Extrastriate Streams: Dorsal (MT/PPC motion & guidance; microstimulation biases choice) vs. Ventral (V4/IT invariant objects/faces)."
+    ],
+    "question": "How did Newsome and Salzman move beyond correlation to prove area MT neurons causally drive visual motion perception?",
+    "answer": "Delivering weak electrical microstimulation to a single direction-tuned MT column during random-dot motion viewing systematically biased the monkey's perceptual choices toward that column's preferred direction.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 4, §§4.9–4.16, Figs. 4-26 to 4-36",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-harvard-mcb80x",
+      "oc-mit-913"
+    ]
+  },
+  {
+    "id": "kc7-luo-05a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 5",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 5.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Retinotopic Map Wiring: EphA–Ephrin-A Gradients & Relative Competition",
+    "essence": "Graded retinal EphA receptors facing repulsive collicular Ephrin-A gradients—paired with relative axon–axon competition—establish continuous 2D spatial maps.",
+    "diagram": {
+      "type": "development_wiring",
+      "variant": "ephrin_gradient"
+    },
+    "bullets": [
+      "Repulsive Counter-Gradient: Temporal-high EphA RGCs are repelled from posterior-high Ephrin-A SC, terminating anteriorly.",
+      "Relative Readout Proof (EphA3 KI): Doubling EphA in 50% of RGCs splits the map into two complete maps via relative competition.",
+      "Orthogonal Axis: Dorsoventral retina maps onto mediolateral SC via EphB–Ephrin-B bidirectional signaling."
+    ],
+    "question": "Why do nasal retinal axons (low EphA) terminate in posterior superior colliculus instead of spreading uniformly across anterior SC too?",
+    "answer": "Temporal axons occupy anterior SC and outcompete nasal axons there (assisted by reverse Ephrin-A→EphA signaling and counter-gradients), pushing low-EphA nasal terminals into posterior territory.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 5, §§5.2–5.7, Figs. 5-5 to 5-14",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-mit-901"
+    ]
+  },
+  {
+    "id": "kc7-luo-05b",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 5",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 5.2",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Spontaneous Stage II Retinal Waves & Critical-Period Refinement",
+    "essence": "Before eye opening, correlated intra-eye cholinergic waves drive Hebbian eye-specific dLGN segregation, followed post-eye-opening by PV-gated critical-period plasticity.",
+    "diagram": {
+      "type": "development_wiring",
+      "variant": "neurotrophin_pruning"
+    },
+    "bullets": [
+      "Pre-Vision Hebbian Instructor: Starburst amacrine waves correlate neighbor RGCs within one eye while left/right eyes fire independently.",
+      "Asynchronous Competition Rule: Disrupting β2-nAChR waves or driving both optic nerves synchronously prevents eye segregation.",
+      "PV+ Critical-Period Gate: Maturing fast-spiking PV+ basket inhibition opens V1 ocular dominance plasticity; PNNs close it."
+    ],
+    "question": "Why does binocular deprivation (closing BOTH eyes) cause much less V1 loss for a given eye than monocular deprivation during the critical period?",
+    "answer": "Ocular dominance plasticity is driven by competitive Hebbian imbalance between the two eyes rather than simple disuse; when one eye remains open, its active inputs outcompete and strip territory from the deprived eye.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 5, §§5.8–5.11, Figs. 5-17 to 5-25",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-mit-901"
+    ]
+  },
+  {
+    "id": "kc7-luo-06a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 6",
+    "lessonId": "oc-mit-901",
+    "code": "Luo Ch. 6.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Olfactory 1-Receptor–1-Glomerulus Map vs. Gustatory Labeled Lines",
+    "essence": "Each OSN expresses 1 of ~1,000 OR alleles and converges on 2 glomeruli for combinatorial odor coding, whereas taste cells co-express receptor families in labeled lines.",
+    "diagram": {
+      "type": "development_wiring",
+      "variant": "olfactory_glomeruli"
+    },
+    "bullets": [
+      "Singular Allelic Choice: Heterochromatin silencing + LSD1 feedback locks each OSN onto a single odorant GPCR allele.",
+      "Glomerular Convergence (~1,000:1): Same-OR axons coalesce onto invariant bulb glomeruli → CoA (innate) & Piriform (associative).",
+      "Taste Contrast: Bitter cells co-express ~30 T2Rs together in one labeled-line cell so any toxin triggers uniform rejection."
+    ],
+    "question": "How do mitral/tufted projections to Cortical Amygdala versus Piriform Cortex divide behavioral function?",
+    "answer": "Stereotyped projections to posterolateral Cortical Amygdala mediate innate odor valence (e.g., predator fear or attraction), whereas distributed random projections onto Piriform Cortex support learned associative odor memories.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 6, §§6.1–6.11, Figs. 6-4 to 6-19",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-mit-901",
+      "oc-duke-medneuro"
+    ]
+  },
+  {
+    "id": "kc7-luo-06b",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 6",
+    "lessonId": "oc-mit-901",
+    "code": "Luo Ch. 6.2",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Microsecond Mechanotransduction: Hair-Cell TMC1 Tip Links & Skin Piezo2",
+    "essence": "Mechanical force gates auditory TMC1 channels directly via tip-link springs in ~10 µs (powered by +80 mV endolymph K+) and flattens Piezo2 propellers in touch afferents.",
+    "diagram": {
+      "type": "development_wiring",
+      "variant": "mechanosensory_tip"
+    },
+    "bullets": [
+      "Hair-Cell Tip Link: Stereocilia deflection stretches CDH23/PCDH15 tip links → pulls TMC1 open → K+ influx from +80 mV endolymph.",
+      "Cochlear Amplifier: Basilar membrane tonotopy (base=high, apex=low Hz) is sharpened >100× by outer hair cell Prestin motility.",
+      "Touch & Thermonociception: Piezo2 transduces light touch (Merkel/LTMRs) and proprioception; TRPV1 (>43 °C) & TRPM8 (<25 °C) sense pain/temp."
+    ],
+    "question": "Why does opening K+ channels at cochlear hair-cell stereocilia tips depolarize rather than hyperpolarize the cell?",
+    "answer": "Stereocilia sit in high-K+ (~150 mM) scala media endolymph held at +80 mV while the soma sits at −55 mV in low-K+ perilymph, creating a ~135 mV electrical gradient driving K+ INFLUX.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 6, §§6.13–6.25, Figs. 6-23 & 6-38",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-mit-901",
+      "oc-duke-medneuro"
+    ]
+  },
+  {
+    "id": "kc7-luo-07a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 7",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 7.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Morphogen Patterning (Shh/BMP), Cortical Migration & Midline Robo3 Switch",
+    "essence": "Opposing Shh/BMP gradients specify fates, radial glia scaffold inside-out L6→L2/3 cortex, and Robo3 flips commissural growth cones from Netrin attraction to Slit expulsion.",
+    "diagram": {
+      "type": "development_wiring",
+      "variant": "midline_robo3"
+    },
+    "bullets": [
+      "Inside-Out + Tangential Assembly: Dorsal radial glia build L6→L2/3 excitatory layers; ventral MGE/CGE interneurons migrate tangentially.",
+      "Four Guidance Families: Netrin ↔ DCC(+)/Unc5(−); Slit ↔ Robo(−); Semaphorin ↔ Nrp/Plexin(−); Ephrin ↔ Eph.",
+      "Midline Robo3 Switch: Pre-crossing Robo3.1 blocks Slit repulsion; post-crossing Robo1/2 surge expels axons & silences DCC-Netrin."
+    ],
+    "question": "How does pulsing plasmid DNA via in utero electroporation at E12.5 versus E15.5 target different mouse cortical layers?",
+    "answer": "Because cortical radial glia generate layers in an inside-out birthrate sequence, electroporating ventricular progenitors at E12.5 labels deep-layer (L5/L6) pyramidal cells, whereas E15.5 labels upper-layer (L2/3) pyramidal cells.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 7, §§7.1–7.8, Figs. 7-3 to 7-23",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-stanford-luo"
+    ]
+  },
+  {
+    "id": "kc7-luo-07b",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 7",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 7.2",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Synaptic Specificity, Retrograde NGF–TrkA Survival & Microglial C1q Pruning",
+    "essence": "Adhesion codes match synaptic partners, limiting target neurotrophins scale surviving neuron counts, and microglial C1q/C3 phagocytosis removes weak synapses.",
+    "diagram": {
+      "type": "development_wiring",
+      "variant": "neurotrophin_pruning"
+    },
+    "bullets": [
+      "Adhesion & Self-Avoidance: Cadherins/Sidekicks/Teneurins match partners; stochastic Protocadherins drive sister-dendrite self-avoidance.",
+      "Neurotrophic Survival (Levi-Montalcini): Limiting target NGF→TrkA / BDNF→TrkB endosomes ride dynein retrogradely to block apoptosis.",
+      "Complement Pruning: Inactive terminals accumulate C1q & C3 tags and are engulfed via microglial CR3 complement receptors."
+    ],
+    "question": "What evolutionary/developmental problem is solved by overproducing vertebrate neurons 2-fold and pruning ~50% via target-derived neurotrophins?",
+    "answer": "Competition for limiting target-secreted NGF/BDNF automatically matches innervating neuron numbers proportionally to variable peripheral or central target sizes without needing pre-programmed cell counts.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 7, §§7.9–7.18, Figs. 7-26 to 7-42",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-stanford-luo"
+    ]
+  },
+  {
+    "id": "kc7-luo-08a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 8",
+    "lessonId": "oc-duke-medneuro",
+    "code": "Luo Ch. 8.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Basal Ganglia Direct (D1 Go) vs. Indirect (D2 No-Go) Action Selection",
+    "essence": "D1-MSNs disinhibit motor thalamus while D2-MSNs reinforce the tonic SNr/GPi brake; SNc dopamine excites D1 (Gs) and inhibits D2 (Gi) to promote movement synergistically.",
+    "diagram": {
+      "type": "systems_plasticity",
+      "variant": "basal_ganglia"
+    },
+    "bullets": [
+      "Direct Go Loop: Cortex (+) → D1-MSN (−) ⊣ tonic SNr/GPi (−) → disinhibits Motor Thalamus/SC (+ movement).",
+      "Indirect No-Go Loop: Cortex (+) → D2-MSN (−) ⊣ GPe (−) ⊣ STN (+) → excites SNr/GPi (−) (suppresses competing actions).",
+      "Co-Activation Reality: In vivo GCaMP shows focal D1 ('release target') and surrounding D2 ('veto competitors') co-fire at initiation."
+    ],
+    "question": "Why does SNc dopamine depletion in Parkinson's disease cause akinesia/bradykinesia across BOTH striatal pathways?",
+    "answer": "Loss of dopamine reduces Gs-D1 excitation (weakening the Direct Go disinhibition) AND removes Gi-D2 inhibition (over-activating the Indirect STN→GPi brake), locking motor thalamus under excessive tonic GABA inhibition.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 8, §§8.7–8.9, Fig. 8-22",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-duke-medneuro",
+      "oc-mit-901"
+    ]
+  },
+  {
+    "id": "kc7-luo-09a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 9",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 9.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Hypothalamic Homeostasis: AgRP vs. POMC & Sensory Feedforward Reset",
+    "essence": "Arcuate AgRP ('hunger') and POMC ('satiety') neurons combine slow metabolic hormone sensing with rapid sensory feedforward drops that anticipate meal calories.",
+    "diagram": {
+      "type": "systems_plasticity",
+      "variant": "agrp_pomc"
+    },
+    "bullets": [
+      "Opposing Drives: Fasting/ghrelin excites AgRP/NPY/GABA (drives feeding); leptin excites POMC (α-MSH → PVH MC4R satiety).",
+      "Anticipatory Drop (<10 s): Sight/smell of accessible food inhibits AgRP neurons BEFORE nutrient absorption, preventing digestive-lag overeating.",
+      "Co-Transmitter Timescales: Fast GABA/NPY trigger immediate eating; slow melanocortin antagonist AgRP sustains multi-hour drive."
+    ],
+    "question": "What happens to AgRP GCaMP activity if a fasted mouse sees food behind an inaccessible barrier or consumes non-caloric gel?",
+    "answer": "Sensory cues cause an initial anticipatory drop in AgRP activity, but when gut vagal/post-ingestive caloric feedback fails to arrive, AgRP firing rebounds back to high hunger levels.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 9, §§9.4–9.7, Figs. 9-10 to 9-15",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-cohen-fieldtrip"
+    ]
+  },
+  {
+    "id": "kc7-luo-09b",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 9",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 9.2",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "SCN Circadian TTFL Clock, Sleep Flip-Flop Switch & Thalamic Spindles",
+    "essence": "A ~24 h CLOCK:BMAL1 ⇄ PER:CRY transcriptional clock + homeostatic pressure switch mutual-inhibition VLPO ⇄ Wake circuits stabilized by LH Orexin.",
+    "diagram": {
+      "type": "systems_plasticity",
+      "variant": "sleep_flipflop"
+    },
+    "bullets": [
+      "SCN Clock (Process C): CLOCK:BMAL1 drives Per/Cry; PER:CRY feeds back to repress transcription (~24 h cycle entrained by ipRGCs).",
+      "Orexin-Stabilized Flip-Flop: Preoptic VLPO GABA ⇄ Wake monoamines (LC/DR/TMN); Orexin loss destabilizes states → narcolepsy/cataplexy.",
+      "NREM Triad: Low ACh/NE shifts TRN + Thalamic Relay CaV3 channels into 11–16 Hz spindles coupled to <1 Hz cortical slow waves & SWRs."
+    ],
+    "question": "Why does loss of Lateral Hypothalamic Orexin/Hypocretin cause narcoleptic state fragmentation rather than permanent coma?",
+    "answer": "Orexin is not the sole generator of wakefulness, but the stabilizer reinforcing the wake side of the bistable VLPO ⇄ monoamine flip-flop switch; without it, noisy perturbations cause abrupt Wake↔REM/NREM collapses.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 9, §§9.9–9.13, Figs. 9-20 to 9-29",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-cohen-fieldtrip"
+    ]
+  },
+  {
+    "id": "kc7-luo-10a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 10",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 10.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Perinatal Organizational vs. Adult Activational Hormones & VMHvl / MPOA",
+    "essence": "Perinatal steroids permanently sculpt hypothalamic circuit survival/wiring, while adult hormones and graded firing rates gate mating, aggression, and parenting.",
+    "diagram": {
+      "type": "systems_plasticity",
+      "variant": "three_pillars"
+    },
+    "bullets": [
+      "Rodent Aromatase Rule: Perinatal male testosterone converts locally via brain aromatase into estradiol to masculinize BNST/POA/VMH.",
+      "Scalable VMHvl (Esr1+) Coding: Low optogenetic activation evokes social sniffing/mounting; high intensity triggers attack.",
+      "MPOA Galanin+ Parenting: Necessary & sufficient in both sexes; modular axons route motor grooming (PAG) vs. motivation (VTA)."
+    ],
+    "question": "Why isn't the perinatal female mouse brain masculinized by maternal circulating estrogens?",
+    "answer": "Plasma α-fetoprotein binds circulating maternal estradiol and prevents it from crossing the neonatal blood–brain barrier, whereas testicular testosterone enters the male brain freely and is aromatized locally into estradiol.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 10, §§10.6–10.10, Figs. 10-16 to 10-25",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-duke-medneuro"
+    ]
+  },
+  {
+    "id": "kc7-luo-11a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 11",
+    "lessonId": "oc-mit-901",
+    "code": "Luo Ch. 11.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "NMDAR Coincidence Detection: CaMKII AMPAR Insertion (LTP) vs. Calcineurin (LTD)",
+    "essence": "Postsynaptic depolarization expels Mg2+ from glutamate-bound NMDARs; large rapid Ca2+ surges activate CaMKII (LTP), whereas modest prolonged Ca2+ activates Calcineurin (LTD).",
+    "diagram": {
+      "type": "systems_plasticity",
+      "variant": "ltp_ltd_nmda"
+    },
+    "bullets": [
+      "Silent Synapse Unsilencing: Naive spines containing only NMDARs gain functional AMPAR slots upon CaMKII Thr286 phosphorylation.",
+      "Ca2+ Affinity Asymmetry: High-affinity phosphatase Calcineurin/PP1 responds to low 1 Hz Ca2+ (LTD); CaMKII needs high 100 Hz Ca2+ (LTP).",
+      "Early vs. Late LTP: Early LTP (<2 h) traffics existing AMPARs; Late LTP (>3 h) requires PKA/ERK → CREB transcription & translation."
+    ],
+    "question": "What experimental observation proved the existence of 'silent synapses' in immature CA1 hippocampus?",
+    "answer": "Minimal stimulation evoked zero postsynaptic current at −70 mV (where NMDARs are Mg2+-blocked and AMPARs are absent), yet evoked clear NMDAR EPSCs at +40 mV—and after LTP pairing, robust AMPAR EPSCs appeared at −70 mV.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 11, §§11.3–11.8, Figs. 11-7 to 11-18",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-mit-901",
+      "oc-stanford-luo"
+    ]
+  },
+  {
+    "id": "kc7-luo-11b",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 11",
+    "lessonId": "oc-mit-901",
+    "code": "Luo Ch. 11.2",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Hippocampal Place / Grid Cognitive Map, DG/CA3 & SWR Consolidation",
+    "essence": "MEC Grid cells feed DG pattern separation, CA3 autoassociative completion, and CA1 Place cells, which replay compressed trajectories during NREM ripples to consolidate cortex.",
+    "diagram": {
+      "type": "systems_plasticity",
+      "variant": "three_pillars"
+    },
+    "bullets": [
+      "DG vs. CA3 Division: Sparse DG granule cells orthogonalize similar contexts; recurrent CA3 collaterals recall full episodes from partial cues.",
+      "Spatial Code: MEC hexagonal Grid + border + head-direction cells anchor hippocampal CA1/CA3 Place fields.",
+      "Offline SWR Replay: 150–250 Hz Sharp-Wave Ripples replay waking paths at 10–20× speed during rest/NREM to stabilize neocortical memory."
+    ],
+    "question": "What selective behavioral deficit occurs when NMDA receptors are knocked out specifically in hippocampal CA3 pyramidal cells (Nakazawa et al.)?",
+    "answer": "Mice learn and recall the Morris water maze normally when full distal room cues are present, but fail when most cues are removed—demonstrating CA3 recurrent plasticity is required for pattern completion from partial cues.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 11, §§11.9–11.15, Figs. 11-22 to 11-36",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-mit-901",
+      "oc-stanford-luo"
+    ]
+  },
+  {
+    "id": "kc7-luo-12a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 12",
+    "lessonId": "oc-duke-medneuro",
+    "code": "Luo Ch. 12.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Brain Disorders: Adult Rett Rescuability, Scn1a PV Epilepsy & Seeded Tau/α-Syn",
+    "essence": "Cell-type channel expression explains interneuron epilepsy (Scn1a), conditional reactivation proves adult Rett rescuability (Mecp2), and misfolded proteins spread trans-synaptically.",
+    "diagram": {
+      "type": "systems_plasticity",
+      "variant": "lof_gof"
+    },
+    "bullets": [
+      "Adult Rescuability (Guy et al.): Restoring Mecp2 in symptomatic adult (>=P60) mice reverses Rett deficits (ongoing synaptic maintenance!).",
+      "Interneuron Channelopathy: Heterozygous Scn1a (NaV1.1) loss cripples fast-spiking PV+ GABA inhibition, disinhibiting cortex into Dravet seizures.",
+      "Seeded Proteinopathy & Gene Therapy: Tau/α-Synuclein spread along connected circuits; systemic AAV9-SMN1 rescues infantile SMA."
+    ],
+    "question": "Why does losing 50% of a sodium channel (NaV1.1 / SCN1A) cause epileptic hyperexcitability instead of hypoexcitability?",
+    "answer": "Fast-spiking PV+ inhibitory interneurons rely critically on NaV1.1 to fire high-frequency GABAergic bursts, whereas excitatory pyramidal cells rely on NaV1.2/1.6—so NaV1.1 loss selectively collapses network inhibition.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 12, §§12.1–12.14",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-duke-medneuro",
+      "oc-stanford-luo"
+    ]
+  },
+  {
+    "id": "kc7-luo-13a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 13",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 13.1",
+    "epistemic": "Biological Mechanism · Textbook Synthesis",
+    "title": "Neural Evolution: Pre-Metazoan Channels, Enhancer Divergence & Primate oRG",
+    "essence": "Ion channels and synaptic scaffolds evolved in unicellular ancestors, diversified via duplication + enhancer rewiring, and expanded primate cortex via Outer Radial Glia.",
+    "diagram": {
+      "type": "development_wiring",
+      "variant": "neural_tube_shh"
+    },
+    "bullets": [
+      "Ancient Molecular Parts: Choanoflagellates already possess Na+/Ca2+/K+ channels and PSD-95/Homer scaffold domains.",
+      "Duplication + Enhancers: Trichromatic M/L opsins and ~1,000 mouse ORs arose via gene duplication + modular enhancer divergence.",
+      "Outer Radial Glia (oRG): Self-renewing oSVZ progenitors + hominid duplicates (ARHGAP11B, NOTCH2NL) drive folded primate L2/3 expansion."
+    ],
+    "question": "Why does evolutionary circuit rewiring more frequently mutate cis-regulatory enhancers than protein-coding sequences?",
+    "answer": "Core transcription factors and guidance receptors are used across many organs and brain regions; mutating one modular enhancer alters expression in a single cell type/stage without lethal body-wide pleiotropy.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 13, §§13.1–13.10",
+    "epistemic_type": "established_principle",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-mit-913"
+    ]
+  },
+  {
+    "id": "kc7-luo-14a",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 14",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 14.1",
+    "epistemic": "Experimental Methodology & Controls",
+    "title": "Viral Vector Principles (AAV vs. Lentivirus vs. HSV) & Capsid Routes",
+    "essence": "Episomal AAV (~4.7 kb) dominates chronic mouse circuit work across local, retrograde (rAAV2-retro), and C57BL/6J BBB-crossing (AAV-PHP.eB) capsids.",
+    "diagram": {
+      "type": "viral_vectors"
+    },
+    "bullets": [
+      "Capacity vs. Kinetics (Table 14-1): AAV (~4.7 kb ssDNA, 2–3 wk → yrs, episomal); Lentivirus (~8 kb RNA, integrates); HSV (~150 kb dsDNA, 1–3 d).",
+      "Retrograde vs. Anterograde: rAAV2-retro & CAV-2 enter axon terminals retrogradely; high-titer AAV1-Cre jumps 1 synapse anterogradely.",
+      "Strain Caveat for PHP.eB: Systemic AAV-PHP.eB crosses BBB via LY6A in C57BL/6J, but FAILS in Ly6a-mutant BALB/cJ mice & primates."
+    ],
+    "question": "What happens if you clone a 5.8 kb transgene cassette between AAV ITRs, and what vector alternatives solve it?",
+    "answer": "Exceeding ~4.7–4.9 kb causes incomplete 5'-truncated genome packaging and drastic titer/expression failure; use compact promoters/CW3SL, split dual-AAV intein/trans-splicing, or switch to Lentivirus (~8 kb) / HSV (~150 kb).",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 14, §14.7, Table 14-1 (p. 605)",
+    "epistemic_type": "experimental_methodology",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-ucl-neuropixels",
+      "oc-mne-caiman"
+    ]
+  },
+  {
+    "id": "kc7-luo-14b",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 14",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 14.2",
+    "epistemic": "Experimental Methodology & Controls",
+    "title": "Irreversible Cre-DIO / FLEx Switch, Intersectional Con/Fon & MADM Mosaics",
+    "essence": "Two incompatible lox pairs (loxP + lox2272) lock antisense viral payloads ON irreversibly in Cre+ cells, refined further by Cre ∩ Flp Boolean gates and single-cell MADM.",
+    "diagram": {
+      "type": "dio_flex"
+    },
+    "bullets": [
+      "Why 2 Heterotypic Lox Pairs: Cre inverts the antisense ORF once, aligning identical sites in cis for irreversible excision lock (zero basal leak).",
+      "Boolean Intersection (INTRSECT): Con/Fon vectors require BOTH Cre (cell type) AND Flp (e.g., retrograde rAAV2-retro-FlpO from target).",
+      "Single-Cell Autonomy (MADM): Mitotic recombination births sparse GFP+ (−/−) vs. tdTomato+ (+/+) sibling cells inside a normal brain."
+    ],
+    "question": "Why is injecting adult AAV-DIO into a Cre knock-in mouse more specific than crossing that Cre mouse to a germline Ai14 (LSL-tdTomato) reporter?",
+    "answer": "Germline Ai14 permanently labels every lineage that expressed Cre even briefly during embryogenesis, whereas adult AAV-DIO recombines exclusively in cells actively expressing Cre in the targeted nucleus after surgery.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 14, §§14.8–14.11, Figs. 14-11 to 14-13",
+    "epistemic_type": "experimental_methodology",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-ucl-neuropixels",
+      "oc-mne-caiman"
+    ]
+  },
+  {
+    "id": "kc7-luo-14c",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 14",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 14.3",
+    "epistemic": "Experimental Methodology & Controls",
+    "title": "Monosynaptic Rabies Tracing (EnvA-RVΔG + TVA/oG) & Input–Output TRIO",
+    "essence": "EnvA–TVA restricts rabies entry to starter cells while trans-supplied oG enables strictly 1 retrograde synaptic jump; TRIO gates starter cells by output projection.",
+    "diagram": {
+      "type": "rabies_tracing"
+    },
+    "bullets": [
+      "Color Readout: Starter cells = TVA-mCherry+ / RV-GFP+ (yellow); direct monosynaptic presynaptic inputs = GFP+ only (green, oG− → halts).",
+      "TRIO / cTRIO (Luo Lab): Retrograde Cre/Flp from Output C unlocks TVA/oG in Relay B, mapping inputs specifically onto B→C projectors.",
+      "Mandatory Leak Controls: Run (1) Cre-negative WT mice (tests leaky TVA entry) and (2) no-oG cohort (confirms zero jump without oG)."
+    ],
+    "question": "Why can leaky trace expression of TVA in Cre-negative cells create false starter cells locally without causing false long-range input labeling?",
+    "answer": "Avian EnvA-RVΔG binds TVA with ultra-high sensitivity so trace TVA admits rabies locally, but without high trans-complemented oG expression those cells cannot bud infectious virions across synapses to upstream regions.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 14, §14.19, Figs. 14-33 & 14-34 (pp. 624–626)",
+    "epistemic_type": "experimental_methodology",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-ucl-neuropixels",
+      "oc-mne-caiman"
+    ]
+  },
+  {
+    "id": "kc7-luo-14d",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 14",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 14.4",
+    "epistemic": "Experimental Methodology & Controls",
+    "title": "Activity-Dependent TRAP2 (Fos-iCreERT2 / 4-OHT) & Viral Loss-of-Function",
+    "essence": "4-OHT unlocks Fos-driven iCreERT2 during a ~4–6 h behavioral window to capture active ensembles, while taCasp3, shRNAmir, and somatic CRISPR dissect cell vs. gene necessity.",
+    "diagram": {
+      "type": "inducible_trap"
+    },
+    "bullets": [
+      "TRAP2 Window: 4-OHT releases cytoplasmic HSP90-bound iCreERT2 into the nucleus (~4–6 h window vs. ~24–36 h for Tamoxifen).",
+      "Cell Ablation (flex-taCasp3): Cleanly kills Cre+ somata via apoptosis while sparing passing axons (unlike electrolytic/excitotoxic lesions).",
+      "Molecular LOF: Pol-II DIO-shRNAmir (+ scramble & resistant-cDNA rescue) or AAV-sgRNA in LSL-Cas9 mice depletes 1 target protein."
+    ],
+    "question": "What two negative control groups are essential to validate a TRAP2 engram-tagging experiment?",
+    "answer": "(1) Stimulus + Vehicle (no 4-OHT) to verify zero ligand-independent iCreERT2 nuclear leak; and (2) Home-Cage + 4-OHT to quantify baseline background Fos labeling unrelated to the task.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 14, §§14.7–14.10 & §14.23, Figs. 14-10 & 14-14",
+    "epistemic_type": "experimental_methodology",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-ucl-neuropixels",
+      "oc-mne-caiman"
+    ]
+  },
+  {
+    "id": "kc7-luo-14e",
+    "trackId": "track-luo",
+    "chapterKey": "Luo Ch. 14",
+    "lessonId": "oc-stanford-luo",
+    "code": "Luo Ch. 14.5",
+    "epistemic": "Experimental Methodology & Controls",
+    "title": "Axon-Terminal Silencing Paradox & Mandatory 2×2 Perturbation Controls",
+    "essence": "Axonal Cl−/H+ opsins trigger paradoxical transmitter release (use Gi-coupled eOPN3/hM4Di for terminals), and every perturbation requires a 2×2 fluorophore-only light/drug control.",
+    "diagram": {
+      "type": "terminal_silencing"
+    },
+    "bullets": [
+      "Soma vs. Terminal Rule: Use soma-targeted stGtACR2 at cell bodies; use Gi-coupled eOPN3 (532 nm) or local DCZ on hM4Di at axon terminals!",
+      "2×2 Artifact Isolation: Opsin/DREADD-negative (AAV-DIO-eYFP) mice + identical laser mW (+0.5–2 °C heating/flash) or low-dose DCZ/CNO.",
+      "Histological & Ontogeny Rigor: Scale <P60 juvenile AP by (B–L / 4.2 mm), report Specificity & Coverage %, and exclude misses blinded."
+    ],
+    "question": "Why does illuminating presynaptic terminals expressing GtACR (Cl− channel) or ArchT (H+ pump) fail as a clean pathway-silencing strategy?",
+    "answer": "Boutons maintain elevated [Cl−]i (sparse KCC2), so opening GtACR causes depolarizing Cl− efflux and spikes; prolonged ArchT proton pumping alkalinizes bouton pH, elevating spontaneous Ca2+-independent vesicular release.",
+    "refBook": "Liqun Luo, Principles of Neurobiology, 2nd Ed. (2021), Ch. 14, §§14.12–14.17 & §§14.24–14.29",
+    "epistemic_type": "experimental_methodology",
+    "linkedCourseIds": [
+      "oc-stanford-luo",
+      "oc-ucl-neuropixels",
+      "oc-mne-caiman"
+    ]
+  },
+  {
+    "id": "kc7-da-01a",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 1",
+    "lessonId": "oc-mit-940",
+    "code": "D&A Ch. 1.1",
+    "epistemic": "Statistical / Normative Theory",
+    "title": "Neural Response Function ρ(t), Causal Filtering & Tuning Curves",
+    "essence": "Spike sequences are represented as sums of Dirac δ impulses smoothed by causal or Gaussian windows to estimate trial-averaged rate r(t) and stimulus tuning f(s).",
+    "latexFormula": "\\rho(t) = \\sum_{i=1}^{n} \\delta(t - t_i), \\qquad r_{\\mathrm{est}}(t) = \\int_{0}^{\\infty} w(\\tau)\\,\\rho(t - \\tau)\\,d\\tau",
+    "formulaNote": "Causal α-window w(τ) = [α²τ exp(−ατ)]_+ avoids peeking into future spikes (unlike centered Gaussian kernels).",
+    "bullets": [
+      "Three Modeling Roles (Preface): Descriptive ('What'), Mechanistic ('How' biophysics), and Interpretive/Normative ('Why' optimal).",
+      "Trial-Averaged Density r(t) = ⟨ρ(t)⟩: Probability per unit time that a spike falls in [t, t + Δt) across repeated stimulus trials.",
+      "Tuning Curves ⟨r⟩ = f(s): Gaussian (V1 orientation), Cosine (M1 reach direction), or Sigmoidal monotonic (retinal/MT contrast)."
+    ],
+    "question": "Why must a real-time biological synapse or online neural decoder use a causal kernel (w(τ) = 0 for τ < 0) rather than a symmetric Gaussian kernel to estimate r(t)?",
+    "answer": "A symmetric Gaussian kernel integrates spikes at times t' > t (in the future), whereas physical postsynaptic conductances (such as exponential or α-functions) can depend only on past spikes t_i ≤ t.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 1, §§1.1–1.3, Eqs. 1.1–1.13 (pp. 7–19)",
+    "epistemic_type": "statistical_normative_theory",
+    "linkedCourseIds": [
+      "oc-mit-940",
+      "oc-nma-compneuro",
+      "oc-bu-kramer"
+    ]
+  },
+  {
+    "id": "kc7-da-01b",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 1",
+    "lessonId": "oc-mit-940",
+    "code": "D&A Ch. 1.2",
+    "epistemic": "Statistical / Normative Theory",
+    "title": "Homogeneous Poisson Spike Process: Fano Factor & ISI Coefficient of Variation",
+    "essence": "When spikes occur independently at constant rate r with zero memory, counts follow a Poisson distribution (F = 1) and intervals follow an exponential distribution (CV = 1).",
+    "latexFormula": "P_T[n] = \\frac{(rT)^n}{n!}e^{-rT} \\;\\Rightarrow\\; F = \\frac{\\sigma_n^2}{\\langle n \\rangle} = 1, \\qquad p[\\tau] = r e^{-r\\tau} \\;\\Rightarrow\\; C_V = \\frac{\\sigma_\\tau}{\\langle \\tau \\rangle} = 1",
+    "formulaNote": "Scope: Memoryless assumption breaks at short ISIs (refractoriness → CV < 1) and across slow state drifts (F > 1).",
+    "bullets": [
+      "Refractory Regularization: Absolute/relative refractory recovery suppresses short ISIs, dropping CV and Fano factor below 1 at high r.",
+      "Bursting & State Gain Fluctuations: Thalamic CaV3 bursts or trial-to-trial cortical arousal fluctuations inflate Fano factor F > 1.5.",
+      "Spike-Time Autocorrelation: Flat (δ(τ) + r²) for Poisson; exhibits a refractory trough near τ = 0 and side-peaks during rhythms."
+    ],
+    "question": "What biological mechanisms cause an in vivo cortical neuron's spike-count Fano factor F = σ²_n / ⟨n⟩ to exceed 1.0 across repeated identical stimulus trials?",
+    "answer": "Trial-to-trial fluctuations in unobserved internal brain state, attention, or shared network UP/DOWN gain (a doubly stochastic Cox process) add extra rate variance Var(r)·T² on top of Poisson point-process variance ⟨r⟩T.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 1, §1.4, Eqs. 1.23–1.36 (pp. 24–36)",
+    "epistemic_type": "statistical_normative_theory",
+    "linkedCourseIds": [
+      "oc-mit-940",
+      "oc-nma-compneuro",
+      "oc-bu-kramer"
+    ]
+  },
+  {
+    "id": "kc7-da-02a",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 2",
+    "lessonId": "oc-mit-940",
+    "code": "D&A Ch. 2.1",
+    "epistemic": "Statistical / Normative Theory",
+    "title": "Reverse Correlation, Spike-Triggered Average (STA) & Stimulus Whitening",
+    "essence": "Averaging the stimulus window preceding every spike recovers a neuron's linear filter D(τ) directly—strictly when the stimulus is uncorrelated Gaussian white noise.",
+    "latexFormula": "C(\\tau) = \\frac{1}{\\langle n \\rangle}\\sum_{i=1}^{n} s(t_i - \\tau), \\qquad \\mathbf{D} \\propto \\mathbf{Q}_{ss}^{-1}\\,\\mathbf{C}",
+    "formulaNote": "Critical condition: For correlated natural stimuli (1/f²), omitting inverse covariance Q_ss⁻¹ blurs the receptive field!",
+    "bullets": [
+      "White-Noise Proportionality: When Q_ss(τ − τ') = σ² δ(τ − τ'), optimal linear kernel D(τ) = (⟨r⟩ / σ²) C(τ).",
+      "Natural Stimulus Whitening: Multiply STA by regularized inverse stimulus autocorrelation Q_ss⁻¹ (or fit a Maximum-Likelihood GLM).",
+      "Zero-STA Symmetry Trap: Even-symmetric nonlinear cells (e.g., ON-OFF V1 Complex cells) yield C(τ) ≈ 0 and require STC covariance eigenvalues."
+    ],
+    "question": "Why does computing a raw Spike-Triggered Average (STA) on natural movies yield a broadened, blurry receptive field compared to white noise?",
+    "answer": "Natural images possess strong long-range spatial correlations (1/k² power spectrum), so C = Q_ss · D; without multiplying by Q_ss⁻¹ (whitening), stimulus correlations smear the true biological filter D.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 2, §§2.1–2.2, Eqs. 2.1–2.23 (pp. 45–60)",
+    "epistemic_type": "statistical_normative_theory",
+    "linkedCourseIds": [
+      "oc-mit-940",
+      "oc-uw-compneuro",
+      "oc-nma-compneuro"
+    ]
+  },
+  {
+    "id": "kc7-da-02b",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 2",
+    "lessonId": "oc-mit-940",
+    "code": "D&A Ch. 2.2",
+    "epistemic": "Statistical / Normative Theory",
+    "title": "LNP Cascade, V1 Gabor Filters & Complex-Cell Quadrature Energy",
+    "essence": "Linear spatiotemporal filtering followed by static rectification models V1 Simple cells, while summing squared 90°-out-of-phase Gabor pairs produces phase-invariant Complex cells.",
+    "latexFormula": "D(x,y) = \\frac{1}{2\\pi\\sigma_x\\sigma_y}\\exp\\!\\left(-\\frac{x^2}{2\\sigma_x^2}-\\frac{y^2}{2\\sigma_y^2}\\right)\\cos(kx - \\phi), \\qquad r_{\\mathrm{complex}} \\propto L_1^2 + L_2^2",
+    "formulaNote": "Space–time non-separable tilted kernels D(x, t) create true direction-selective motion detectors (Adelson–Bergen).",
+    "bullets": [
+      "LNP 3-Stage Pipeline: (1) Linear projection L(t) = D ∗ s, (2) Static threshold/saturation F(L) ≥ 0, (3) Inhomogeneous Poisson spikes.",
+      "Quadrature Phase Invariance: cos²(kx) + sin²(kx) = 1 removes spatial phase φ while preserving orientation & spatial frequency k.",
+      "Motion Energy Tilt: Combining spatial phase shift with temporal biphasic delay creates space–time oriented motion selectivity."
+    ],
+    "question": "Mathematically, why does summing the squared outputs of a cosine-phase Gabor Simple cell and a sine-phase Gabor Simple cell create spatial phase invariance?",
+    "answer": "For a grating stimulus at preferred frequency k, L₁ ∝ A cos(φ_stim) and L₂ ∝ A sin(φ_stim); by the trigonometric identity cos² + sin² = 1, L₁² + L₂² ∝ A² depends purely on contrast amplitude and orientation, independent of phase φ_stim.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 2, §§2.3–2.5, Eqs. 2.27–2.43 (pp. 61–84)",
+    "epistemic_type": "statistical_normative_theory",
+    "linkedCourseIds": [
+      "oc-mit-940",
+      "oc-uw-compneuro",
+      "oc-nma-compneuro"
+    ]
+  },
+  {
+    "id": "kc7-da-03a",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 3",
+    "lessonId": "oc-nma-compneuro",
+    "code": "D&A Ch. 3.1",
+    "epistemic": "Statistical / Normative Theory",
+    "title": "Signal Detection Theory: ROC Curve, Discriminability d′ & Likelihood Ratio",
+    "essence": "Discriminating two stimuli from noisy spike counts r is optimized by the Neyman–Pearson likelihood ratio, with area under the ROC curve giving ideal 2AFC accuracy.",
+    "latexFormula": "d' = \\frac{\\langle r_+ \\rangle - \\langle r_- \\rangle}{\\sigma_r}, \\qquad \\ell(r) = \\frac{p[r|+ ]}{p[r|- ]}, \\qquad P_{\\mathrm{correct}}^{\\mathrm{2AFC}} = \\int_0^1 \\beta(\\alpha)\\,d\\alpha",
+    "formulaNote": "Assumes equal variance σ_r² across + and − distributions for d′; ROC area remains valid for arbitrary distributions.",
+    "bullets": [
+      "Hit (β) vs. False-Alarm (α): Raising threshold z lowers both α and β; ROC curve plots β(z) vs. α(z) from (1,1) to (0,0).",
+      "2AFC Theorem: Area under the single-interval ROC curve equals the probability that r_+ > r_− in a two-alternative forced-choice test.",
+      "Sequential Accumulation → DDM: Summing log-likelihood ratios ln ℓ(r_t) across time steps derives the Drift-Diffusion decision bound."
+    ],
+    "question": "What does an ROC area (AUROC) of 0.50 versus 1.00 signify for a single MT neuron recorded during opposite motion directions?",
+    "answer": "AUROC = 0.50 (diagonal line α = β) means the two spike-count distributions overlap completely (chance discrimination); AUROC = 1.00 means the distributions are completely non-overlapping (100% ideal-observer 2AFC accuracy).",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 3, §3.1, Eqs. 3.1–3.16 (pp. 87–97)",
+    "epistemic_type": "statistical_normative_theory",
+    "linkedCourseIds": [
+      "oc-nma-compneuro",
+      "oc-uw-compneuro",
+      "oc-ibl-data"
+    ]
+  },
+  {
+    "id": "kc7-da-03b",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 3",
+    "lessonId": "oc-nma-compneuro",
+    "code": "D&A Ch. 3.2",
+    "epistemic": "Statistical / Normative Theory",
+    "title": "Bayesian / ML Population Decoding & Fisher Information Cramér–Rao Bound",
+    "essence": "ML and MAP decoders invert population tuning curves optimally, bounded by Fisher Information I_F(s)—which peaks on steep tuning-curve flanks rather than firing peaks.",
+    "latexFormula": "I_F(s) = \\sum_{a=1}^{N} \\frac{\\big(f'_a(s)\\big)^2}{f_a(s)} \\;\\;(\\text{indep. Poisson}), \\qquad \\mathrm{Var}(\\hat{s}_{\\mathrm{unbiased}}) \\ge \\frac{1}{I_F(s)}",
+    "formulaNote": "Scope: Independent Poisson formula breaks when neurons share differential f'(s)-aligned noise correlations!",
+    "bullets": [
+      "Flank vs. Peak Principle: At tuning peak s = s_pref, slope f'(s) = 0 → zero local Fisher info; max sensitivity sits on steep flanks!",
+      "ML vs. MAP: ML maximizes log-likelihood Σ r_a ln f_a(s); MAP adds log-prior ln p[s], pulling noisy estimates toward probable stimuli.",
+      "Information-Limiting Correlations: Noise covariance aligned with tuning derivative f'(s)f'(s)ᵀ caps I_F(s) even as neuron count N → ∞."
+    ],
+    "question": "Why does narrowing tuning curve width σ_tuning sharpen 1D orientation Fisher Information in V1, yet fail in high dimensions D ≥ 3?",
+    "answer": "In 1D, narrower σ increases slope |f'|² ~ 1/σ² faster than it reduces the number of active neurons (~σ), raising I_F ∝ 1/σ; in D dimensions, active neuron fraction scales as σ^D, so I_F ∝ σ^{D−2} actually GROWS with wider tuning for D > 2!",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 3, §§3.2–3.3, Eqs. 3.23–3.45 (pp. 97–116)",
+    "epistemic_type": "statistical_normative_theory",
+    "linkedCourseIds": [
+      "oc-nma-compneuro",
+      "oc-uw-compneuro",
+      "oc-ibl-data"
+    ]
+  },
+  {
+    "id": "kc7-da-04a",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 4",
+    "lessonId": "oc-uw-compneuro",
+    "code": "D&A Ch. 4.1",
+    "epistemic": "Statistical / Normative Theory",
+    "title": "Shannon Mutual Information & Laughlin's Histogram-Equalization Coding",
+    "essence": "Mutual information equals total response entropy minus conditional noise entropy; maximizing H[R] under a rate ceiling predicts f(s) proportional to the stimulus CDF.",
+    "latexFormula": "I(R; S) = H[R] - \\langle H[R|s] \\rangle_s, \\qquad f_{\\mathrm{opt}}(s) = r_{\\max}\\int_{-\\infty}^{s} p[s']\\,ds'",
+    "formulaNote": "Under fixed mean firing-rate ATP budget ⟨r⟩ (rather than hard ceiling r_max), max-entropy p[r] is exponential!",
+    "bullets": [
+      "Signal vs. Noise Entropy: High firing variability only carries high information if H[R|s] (trial-to-trial noise) is simultaneously small.",
+      "Laughlin (1981) Fly LMC Proof: Fly contrast–response slope matches the empirical cumulative distribution of natural contrasts.",
+      "Whitening vs. Smoothing Trade-off: Optimal peripheral filters amplify/whiten high-SNR frequencies and attenuate low-SNR noise."
+    ],
+    "question": "If a neuron's spike train has maximum possible entropy H[R], does that guarantee it transmits high information about visual stimuli?",
+    "answer": "No! If the response is completely independent of the stimulus (pure noise), conditional noise entropy ⟨H[R|s]⟩ equals H[R], yielding zero mutual information I(R; S) = H[R] − H[R] = 0 bits.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 4, §§4.1–4.3, Eqs. 4.1–4.32 (pp. 123–145)",
+    "epistemic_type": "statistical_normative_theory",
+    "linkedCourseIds": [
+      "oc-uw-compneuro",
+      "oc-nma-neuroai"
+    ]
+  },
+  {
+    "id": "kc7-da-05a",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 5",
+    "lessonId": "oc-epfl-gerstner",
+    "code": "D&A Ch. 5.1",
+    "epistemic": "Mechanistic Mathematical Model",
+    "title": "Leaky Integrate-and-Fire (LIF) Dynamics & High-Conductance Shunting",
+    "essence": "LIF integrates subthreshold currents with passive time constant τ_m until threshold V_th, while in vivo synaptic conductances slash effective τ_eff = C_m / g_tot.",
+    "latexFormula": "\\tau_m \\frac{dV}{dt} = E_L - V - r_m g_s(t)(V - E_s) + R_m I_e, \\qquad r_{\\mathrm{isi}} = \\left[\\tau_{\\mathrm{ref}} + \\tau_m \\ln\\frac{R_m I_e + E_L - V_{\\mathrm{reset}}}{R_m I_e + E_L - V_{\\mathrm{th}}}\\right]^{-1}",
+    "formulaNote": "Assumes reset erases membrane memory; add spike-rate adaptation Δg_sra(V − E_K) to capture ISI lengthening.",
+    "bullets": [
+      "Logarithmic Rheobase Onset: Deterministic LIF requires R_m I_e > V_th − E_L; noise smooths the sharp threshold corner.",
+      "Conductance State Acceleration: Balanced background E+I bombardment raises g_tot 3–5×, dropping τ_eff from ~20 ms to ~4 ms!",
+      "Synaptic Saturation: Unlike pure current I_e, excitatory conductance current g_E(V − E_E) shrinks automatically as V approaches 0 mV."
+    ],
+    "question": "Why does a cortical pyramidal neuron respond 3–5× faster to brief inputs in an awake behaving brain than in a silent brain slice?",
+    "answer": "Continuous background excitatory and inhibitory synaptic bombardment in vivo dramatically increases total membrane conductance g_tot, shortening effective time constant τ_eff = C_m / g_tot ('high-conductance state', Destexhe et al.).",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 5, §§5.4–5.8, Eqs. 5.8–5.28 (pp. 162–181)",
+    "epistemic_type": "mechanistic_model",
+    "linkedCourseIds": [
+      "oc-epfl-gerstner",
+      "oc-mit-940",
+      "oc-harvard-mcb80x"
+    ]
+  },
+  {
+    "id": "kc7-da-05b",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 5",
+    "lessonId": "oc-epfl-gerstner",
+    "code": "D&A Ch. 5.2",
+    "epistemic": "Mechanistic Mathematical Model",
+    "title": "Linear Dendritic Cable Equation & Rall's Equivalent Cylinder Rule",
+    "essence": "Balancing axial Ohm's current against transmembrane RC leak yields the linear cable PDE governing dendritic voltage attenuation and temporal delay.",
+    "latexFormula": "\\tau_m \\frac{\\partial V}{\\partial t} = \\lambda^2 \\frac{\\partial^2 V}{\\partial x^2} - (V - E_L) + r_m i_e(x,t), \\qquad \\lambda = \\sqrt{\\frac{a\\,r_m}{2\\,r_L}}, \\qquad a_0^{3/2} = a_1^{3/2} + a_2^{3/2}",
+    "formulaNote": "Steady-state infinite cable decays as V(x) − E_L ∝ exp(−|x|/λ); AC inputs attenuate more steeply than DC.",
+    "bullets": [
+      "Distal Low-Pass Filtering: Distal dendritic EPSPs arrive at the soma smaller in peak amplitude AND broader/slower in rise time.",
+      "Proximal Shunting Veto: An inhibitory synapse placed ON THE PATH between a distal EPSP and the soma vetoes it far more strongly than distal inhibition.",
+      "Rall's 3/2 Rule: Branched trees match impedance without reflection when parent radius^{3/2} equals sum of daughter radii^{3/2}."
+    ],
+    "question": "Why is perisomatic / proximal dendritic GABAergic inhibition (e.g., PV+ basket cells) geometrically optimal for vetoing somatic spike initiation?",
+    "answer": "By cable theory, placing a large shunting conductance g_inh on the proximal path between all dendritic branches and the AIS divides electrotonic current coming from the entire arbor, whereas distal inhibition shunts only its local branch.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 5, §§5.9–5.10, Eqs. 5.31–5.45 (pp. 181–194)",
+    "epistemic_type": "mechanistic_model",
+    "linkedCourseIds": [
+      "oc-epfl-gerstner",
+      "oc-mit-940",
+      "oc-harvard-mcb80x"
+    ]
+  },
+  {
+    "id": "kc7-da-06a",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 6",
+    "lessonId": "oc-epfl-gerstner",
+    "code": "D&A Ch. 6.1",
+    "epistemic": "Mechanistic Mathematical Model",
+    "title": "Hodgkin–Huxley 4D Gating System & Voltage-Clamp Deconstruction",
+    "essence": "Holding membrane potential V constant eliminates capacitive current (C dV/dt = 0) and freezes rate constants α(V), β(V), isolating exponential m³h Na+ and n⁴ K+ kinetics.",
+    "latexFormula": "c_m\\frac{dV}{dt} = -\\bar{g}_L(V-E_L) - \\bar{g}_{\\mathrm{Na}}m^3 h(V-E_{\\mathrm{Na}}) - \\bar{g}_{\\mathrm{K}}n^4(V-E_{\\mathrm{K}}) + \\frac{I_e}{A}, \\qquad \\tau_p(V)\\frac{dp}{dt} = p_\\infty(V) - p",
+    "formulaNote": "p_∞(V) = α_p(V)/[α_p(V)+β_p(V)] and τ_p(V) = 1/[α_p(V)+β_p(V)] for p ∈ {m, h, n}.",
+    "bullets": [
+      "Why Voltage Clamp Was Essential: Without feedback clamping V, positive-feedback Na+ entry causes runaway regenerative spikes.",
+      "Power Exponents (n⁴, m³h): Sigmoidal activation delay at voltage step onset reflects 4 independent KV subunits / 3 NaV activation gates.",
+      "Anode-Break Excitation: Releasing prolonged hyperpolarization (which raised h → 1 and lowered n → 0) lowers threshold enough to fire a rebound spike!"
+    ],
+    "question": "In a voltage-clamp step from −70 mV to 0 mV, why does the potassium current I_K rise with an S-shaped delay while decay back at −70 mV is a simple single exponential?",
+    "answer": "Opening requires all 4 independent subunits to activate: n(t)⁴ = [n_∞(1 − e^{−t/τ_n})]⁴ ~ t⁴ near t=0 (sigmoidal onset), whereas closing requires only 1 of 4 open subunits to close: [n_0 e^{−t/τ_n}]⁴ = n_0⁴ e^{−4t/τ_n} (pure exponential).",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 6, §§6.1–6.2, Eqs. 6.1–6.16 (pp. 195–205)",
+    "epistemic_type": "mechanistic_model",
+    "linkedCourseIds": [
+      "oc-epfl-gerstner",
+      "oc-mit-940"
+    ]
+  },
+  {
+    "id": "kc7-da-06b",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 6",
+    "lessonId": "oc-epfl-gerstner",
+    "code": "D&A Ch. 6.2",
+    "epistemic": "Mechanistic Mathematical Model",
+    "title": "2D Phase-Plane Nullclines, Type I vs. II Excitability & CaV3 T-Channel Bursts",
+    "essence": "Intersecting cubic V-nullclines with slow recovery nullclines classifies SNIC (Type I continuous f–I) vs. Hopf (Type II jump f–I) spiking and post-inhibitory CaV3 bursting.",
+    "latexFormula": "\\frac{dV}{dt} = f(V, w) + I_e = 0 \\;\\;(\\text{cubic } V\\text{-nullcline}), \\qquad \\frac{dw}{dt} = g(V, w) = 0 \\;\\;(\\text{monotone } w\\text{-nullcline})",
+    "formulaNote": "Adding slow Ca2+-dependent K+ or I_T h_T deinactivation separates fast intra-burst spikes from slow burst envelopes.",
+    "bullets": [
+      "Type I (SNIC, I_A current): Continuous f–I curve starting from 0 Hz; positive phase-resetting curve (integrator neurons).",
+      "Type II (Hopf, classic HH): Discontinuous jump to non-zero minimum firing rate with subthreshold damped oscillations (resonator neurons).",
+      "Thalamic I_T Burst Gate: CaV3 h_T requires hyperpolarization (<−70 mV for >60 ms) to deinactivate, switching Wake tonic relay → NREM bursts."
+    ],
+    "question": "How can you tell directly from an experimental f–I curve and subthreshold voltage trace whether a neuron exhibits Type I (SNIC) or Type II (Hopf) excitability?",
+    "answer": "Type I neurons begin firing at arbitrarily low rates (f → 0 Hz smoothly at rheobase) without subthreshold oscillations; Type II neurons jump abruptly from 0 Hz to a finite minimum frequency (e.g., 20–40 Hz) and display damped subthreshold ringing.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 6, §§6.3–6.5 (pp. 206–221)",
+    "epistemic_type": "mechanistic_model",
+    "linkedCourseIds": [
+      "oc-epfl-gerstner",
+      "oc-mit-940"
+    ]
+  },
+  {
+    "id": "kc7-da-07a",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 7",
+    "lessonId": "oc-epfl-gerstner",
+    "code": "D&A Ch. 7.1",
+    "epistemic": "Mechanistic Mathematical Model",
+    "title": "Wilson–Cowan E–I Population Dynamics, Linear Gain & Hopf Oscillations",
+    "essence": "Coupled excitatory–inhibitory firing-rate ODEs amplify eigenmodes selectively and birth self-sustained PING/slow rhythms via Hopf bifurcation when E self-excitation outpaces I.",
+    "latexFormula": "\\tau_E\\frac{dv_E}{dt} = -v_E + F_E(M_{EE}v_E - M_{EI}v_I + h_E), \\qquad J = \\begin{pmatrix} (-1 + F'_E M_{EE})/\\tau_E & -F'_E M_{EI}/\\tau_E \\\\ F'_I M_{IE}/\\tau_I & (-1 - F'_I M_{II})/\\tau_I \\end{pmatrix}",
+    "formulaNote": "Oscillatory Hopf instability occurs when Tr(J) > 0 (fast strong M_EE) while det(J) > 0 (strong E↔I loop).",
+    "bullets": [
+      "Selective Linear Amplification: Recurrent mode gain = 1/(1 − λ_μ) and effective persistence time = τ / (1 − λ_μ) as λ_μ → 1⁻.",
+      "Hopf Oscillation Condition: Fast E self-amplification + slightly slower/stronger I feedback (τ_I ≥ τ_E) drives sustained E–I limit cycles.",
+      "ISN Paradoxical Response: When F'_E M_EE > 1, adding external drive to I cells lowers steady-state rates of BOTH E and I populations!"
+    ],
+    "question": "In the linearized 2D Wilson–Cowan Jacobian J, why can't a network with zero recurrent self-excitation (M_EE = 0) undergo a Hopf limit-cycle oscillation?",
+    "answer": "When M_EE = 0, both diagonal entries of J are strictly negative (−1/τ_E and −(1 + F'_I M_II)/τ_I), forcing Tr(J) = λ₁ + λ₂ < 0; eigenvalues cannot cross into the right half-plane Re(λ) > 0 without positive E self-feedback (or explicit axonal delays).",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 7, §§7.2–7.4, Eqs. 7.11–7.38 (pp. 239–261)",
+    "epistemic_type": "mechanistic_model",
+    "linkedCourseIds": [
+      "oc-epfl-gerstner",
+      "oc-nma-compneuro",
+      "oc-mit-940"
+    ]
+  },
+  {
+    "id": "kc7-da-07b",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 7",
+    "lessonId": "oc-epfl-gerstner",
+    "code": "D&A Ch. 7.2",
+    "epistemic": "Mechanistic Mathematical Model",
+    "title": "Continuous Ring Attractors, Hopfield Memory & Campbell Shot-Noise",
+    "essence": "Mexican-hat symmetry sustains continuous 1D memory bumps, outer-product weights store discrete Hopfield memories, and Campbell's theorem separates synaptic K from q.",
+    "latexFormula": "M(\\theta-\\theta') = -J_0 + J_1\\cos(\\theta-\\theta'), \\qquad \\mathbb{E}[G] = K r q \\tau_s, \\qquad \\mathrm{Var}(G) = \\frac{1}{2} K r q^2 \\tau_s",
+    "formulaNote": "Shot-noise formulas assume stationary independent Poisson inputs (c = 0), no STP, and exponential kernel q exp(−t/τ_s)!",
+    "bullets": [
+      "Ring Attractor (Head Direction / Working Memory): J_1 > J_1,crit sustains a localized activity bump at any angle θ_0 with marginal neutral stability.",
+      "Hopfield Discrete Attractors: Symmetric W_ij ∝ Σ_μ ξ_i^μ ξ_j^μ descends Lyapunov energy E = −½ vᵀWv up to capacity P_max ≈ 0.138 N.",
+      "K vs. q Variance Signature: Holding mean E[G] = K·q·r·τ_s fixed, Var(G) / E[G] = ½ q isolates unitary conductance q (under independent Poisson assumption)."
+    ],
+    "question": "Why does a continuous ring attractor diffuse slowly in angle θ over seconds of delay-period working memory, and how does the brain anchor it?",
+    "answer": "Rotational symmetry gives the bump a zero-eigenvalue neutral mode along ∂v/∂θ, so random Poisson spike noise pushes the bump via a 1D random walk (Var(θ) ∝ D·t) until anchored by external sensory landmarks or short-term synaptic facilitation.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 7, §§7.4–7.5 (pp. 256–276) & Ch. 5 Shot-Noise",
+    "epistemic_type": "mechanistic_model",
+    "linkedCourseIds": [
+      "oc-epfl-gerstner",
+      "oc-nma-compneuro",
+      "oc-mit-940"
+    ]
+  },
+  {
+    "id": "kc7-da-08a",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 8",
+    "lessonId": "oc-epfl-gerstner",
+    "code": "D&A Ch. 8.1",
+    "epistemic": "Mechanistic Mathematical Model",
+    "title": "Hebbian Instability, Oja's PCA Normalization, BCM Sliding Threshold & STDP",
+    "essence": "Unconstrained Hebbian growth diverges; Oja's multiplicative decay extracts the 1st principal component, BCM slides θ_v ~ ⟨v²⟩ for stability, and asymmetric STDP enforces timing competition.",
+    "latexFormula": "\\tau_w\\frac{d\\mathbf{w}}{dt} = v\\mathbf{u} - \\alpha v^2\\mathbf{w} \\;(\\text{Oja}), \\qquad \\tau_w\\frac{d\\mathbf{w}}{dt} = v(v-\\theta_v)\\mathbf{u},\\;\\theta_v \\propto \\langle v^2\\rangle \\;(\\text{BCM})",
+    "formulaNote": "For STDP H(Δt), slightly larger LTD integral (A_− τ_− > A_+ τ_+) stabilizes total postsynaptic firing rate automatically.",
+    "bullets": [
+      "Oja Eigenvector Convergence: At equilibrium, C w = (1/α_norm) w with |w|² = 1/α, extracting the leading PCA direction without weight blow-up.",
+      "BCM Metaplasticity: Dark-rearing lowers ⟨v²⟩, dropping threshold θ_v to favor subsequent LTP upon light re-exposure!",
+      "STDP Sequence Learning: Causal pre-before-post (+5–20 ms) potentiates predictive inputs while acausal post-before-pre (−5–30 ms) prunes laggy inputs."
+    ],
+    "question": "How does BCM theory explain why brief binocular dark-rearing facilitates subsequent LTP induction in visual cortex ('metaplasticity')?",
+    "answer": "Deprivation lowers average postsynaptic activity ⟨v²⟩, sliding the modification threshold θ_v downward so moderate sensory inputs that previously fell in the LTD zone (v < θ_v) now exceed θ_v and induce LTP.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 8, §§8.2–8.3, Eqs. 8.5–8.26 (pp. 288–315)",
+    "epistemic_type": "mechanistic_model",
+    "linkedCourseIds": [
+      "oc-epfl-gerstner",
+      "oc-uw-compneuro"
+    ]
+  },
+  {
+    "id": "kc7-da-09a",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 9",
+    "lessonId": "oc-nma-compneuro",
+    "code": "D&A Ch. 9.1",
+    "epistemic": "Statistical / Normative Theory",
+    "title": "Rescorla–Wagner Blocking & Phasic Dopamine Temporal-Difference Error δ(t)",
+    "essence": "Synaptic learning follows reward prediction error δ(t) = r(t) + γV(t+1) − V(t), matching VTA phasic dopamine bursts, CS transfer, and omission pauses.",
+    "latexFormula": "\\delta(t) = r(t) + \\gamma\\,V(t+1) - V(t), \\qquad \\Delta w_i(t) = \\epsilon\\,\\delta(t)\\,u_i(t)",
+    "formulaNote": "Discount factor 0 < γ ≤ 1 weights delayed future rewards; basal ganglia Actor–Critic pairs ventral Critic V with dorsal D1/D2 Actor.",
+    "bullets": [
+      "Kamin Blocking Proof: Pre-trained cue A predicts r fully (δ = r − w_A = 0), preventing newly paired cue B from acquiring associative weight!",
+      "Three Schultz Dopamine Signatures: (1) Burst to unpredicted reward, (2) Backward propagation to earliest CS, (3) Dip < baseline on reward omission.",
+      "Actor–Critic Architecture: Ventral striatum learns state value V(s); phasic DA δ gates corticostriatal plasticity onto dorsal action-policy MSNs."
+    ],
+    "question": "In a well-trained monkey expecting juice 1.5 s after a tone CS, what happens to VTA dopamine firing at tone onset versus at 1.5 s when juice is unexpectedly withheld?",
+    "answer": "At tone CS onset, V(t+1) jumps from 0 to expected value V > 0, producing a positive phasic dopamine burst (δ > 0); at 1.5 s when juice is omitted (r = 0 and V(t+1) = 0 while V(t) > 0), δ = −V(t) < 0 produces a sharp pause in dopamine firing.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 9, §§9.1–9.4, Eqs. 9.1–9.22 (pp. 329–354)",
+    "epistemic_type": "statistical_normative_theory",
+    "linkedCourseIds": [
+      "oc-nma-compneuro",
+      "oc-uw-compneuro",
+      "oc-ibl-data"
+    ]
+  },
+  {
+    "id": "kc7-da-10a",
+    "trackId": "track-da",
+    "chapterKey": "D&A Ch. 10",
+    "lessonId": "oc-nma-neuroai",
+    "code": "D&A Ch. 10.1",
+    "epistemic": "Statistical / Normative Theory",
+    "title": "Unsupervised Generative Models, Olshausen–Field Sparse Coding & Predictive Coding",
+    "essence": "Imposing a heavy-tailed sparse prior on latent causes of natural images learns localized oriented V1 Gabor filters and motivates top-down predictive error cancellation.",
+    "latexFormula": "\\min_{\\mathbf{v},\\mathbf{G}}\\; \\frac{1}{2}\\|\\mathbf{u} - \\mathbf{G}\\mathbf{v}\\|_2^2 + \\lambda\\sum_{b}|v_b|, \\qquad \\mathbf{e} = \\mathbf{u} - \\mathbf{G}\\mathbf{v} \\;\\;(\\text{prediction error})",
+    "formulaNote": "E-step relaxes neural activities v rapidly; M-step updates synaptic dictionary columns G_b via ΔG ∝ e · vᵀ.",
+    "bullets": [
+      "PCA vs. Sparse Coding: Gaussian PCA yields global Fourier gratings; L1/Cauchy sparsity breaks rotational invariance to form local Gabor edges.",
+      "Explaining Away: Lateral inhibition (−GᵀGv) lets the single best-aligned feature suppress redundant overlapping dictionary units.",
+      "Rao–Ballard Predictive Coding: Feedback pathways carry top-down predictions Gv; feedforward pathways transmit residual error u − Gv."
+    ],
+    "question": "How does Rao and Ballard's predictive coding model explain 'end-stopping' (reduced V1 firing when a bar extends beyond the classical receptive field)?",
+    "answer": "Extended bars match natural continuous contours well, enabling higher visual area V2 (with larger receptive fields) to send an accurate top-down prediction Gv that subtracts and cancels the V1 prediction-error signal u − Gv.",
+    "refBook": "Dayan & Abbott, Theoretical Neuroscience (2001), Ch. 10, §§10.2–10.5 (pp. 366–398)",
+    "epistemic_type": "statistical_normative_theory",
+    "linkedCourseIds": [
+      "oc-nma-neuroai",
+      "oc-uw-compneuro"
+    ]
+  }
+]
